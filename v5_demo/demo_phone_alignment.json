@@ -1,0 +1,688 @@
+[
+  {
+    "text": "i thought we were just here for the meeting",
+    "phones": [
+      {
+        "phone": "SIL",
+        "word": "<sil>",
+        "start": 0.0,
+        "end": 0.28
+      },
+      {
+        "phone": "AY",
+        "word": "i",
+        "start": 0.28,
+        "end": 0.39
+      },
+      {
+        "phone": "TH",
+        "word": "thought",
+        "start": 0.39,
+        "end": 0.55
+      },
+      {
+        "phone": "AO",
+        "word": "thought",
+        "start": 0.55,
+        "end": 0.72
+      },
+      {
+        "phone": "T",
+        "word": "thought",
+        "start": 0.72,
+        "end": 0.77
+      },
+      {
+        "phone": "W",
+        "word": "we",
+        "start": 0.77,
+        "end": 0.86
+      },
+      {
+        "phone": "IY",
+        "word": "we",
+        "start": 0.86,
+        "end": 0.89
+      },
+      {
+        "phone": "W",
+        "word": "were",
+        "start": 0.89,
+        "end": 0.97
+      },
+      {
+        "phone": "ER",
+        "word": "were",
+        "start": 0.97,
+        "end": 1.01
+      },
+      {
+        "phone": "JH",
+        "word": "just",
+        "start": 1.01,
+        "end": 1.16
+      },
+      {
+        "phone": "AH",
+        "word": "just",
+        "start": 1.16,
+        "end": 1.22
+      },
+      {
+        "phone": "S",
+        "word": "just",
+        "start": 1.22,
+        "end": 1.29
+      },
+      {
+        "phone": "T",
+        "word": "just",
+        "start": 1.29,
+        "end": 1.35
+      },
+      {
+        "phone": "HH",
+        "word": "here",
+        "start": 1.35,
+        "end": 1.4
+      },
+      {
+        "phone": "IY",
+        "word": "here",
+        "start": 1.4,
+        "end": 1.46
+      },
+      {
+        "phone": "R",
+        "word": "here",
+        "start": 1.46,
+        "end": 1.53
+      },
+      {
+        "phone": "F",
+        "word": "for(2)",
+        "start": 1.53,
+        "end": 1.64
+      },
+      {
+        "phone": "ER",
+        "word": "for(2)",
+        "start": 1.64,
+        "end": 1.69
+      },
+      {
+        "phone": "DH",
+        "word": "the",
+        "start": 1.69,
+        "end": 1.75
+      },
+      {
+        "phone": "AH",
+        "word": "the",
+        "start": 1.75,
+        "end": 1.79
+      },
+      {
+        "phone": "M",
+        "word": "meeting",
+        "start": 1.79,
+        "end": 1.92
+      },
+      {
+        "phone": "IY",
+        "word": "meeting",
+        "start": 1.92,
+        "end": 2.12
+      },
+      {
+        "phone": "T",
+        "word": "meeting",
+        "start": 2.12,
+        "end": 2.16
+      },
+      {
+        "phone": "IH",
+        "word": "meeting",
+        "start": 2.16,
+        "end": 2.27
+      },
+      {
+        "phone": "NG",
+        "word": "meeting",
+        "start": 2.27,
+        "end": 2.42
+      },
+      {
+        "phone": "SIL",
+        "word": "<sil>",
+        "start": 2.42,
+        "end": 2.79
+      }
+    ],
+    "words": [
+      {
+        "word": "<sil>",
+        "start": 0.0,
+        "end": 0.28
+      },
+      {
+        "word": "i",
+        "start": 0.28,
+        "end": 0.39
+      },
+      {
+        "word": "thought",
+        "start": 0.39,
+        "end": 0.77
+      },
+      {
+        "word": "we",
+        "start": 0.77,
+        "end": 0.89
+      },
+      {
+        "word": "were",
+        "start": 0.89,
+        "end": 1.01
+      },
+      {
+        "word": "just",
+        "start": 1.01,
+        "end": 1.35
+      },
+      {
+        "word": "here",
+        "start": 1.35,
+        "end": 1.53
+      },
+      {
+        "word": "for(2)",
+        "start": 1.53,
+        "end": 1.69
+      },
+      {
+        "word": "the",
+        "start": 1.69,
+        "end": 1.79
+      },
+      {
+        "word": "meeting",
+        "start": 1.79,
+        "end": 2.42
+      },
+      {
+        "word": "<sil>",
+        "start": 2.42,
+        "end": 2.79
+      }
+    ],
+    "audio_seconds": 2.801375,
+    "emotion": "NEU"
+  },
+  {
+    "text": "oh brilliant we can go home early",
+    "phones": [
+      {
+        "phone": "SIL",
+        "word": "<sil>",
+        "start": 0.0,
+        "end": 0.3
+      },
+      {
+        "phone": "OW",
+        "word": "oh",
+        "start": 0.3,
+        "end": 0.5
+      },
+      {
+        "phone": "B",
+        "word": "brilliant",
+        "start": 0.5,
+        "end": 0.61
+      },
+      {
+        "phone": "R",
+        "word": "brilliant",
+        "start": 0.61,
+        "end": 0.66
+      },
+      {
+        "phone": "IH",
+        "word": "brilliant",
+        "start": 0.66,
+        "end": 0.69
+      },
+      {
+        "phone": "L",
+        "word": "brilliant",
+        "start": 0.69,
+        "end": 0.78
+      },
+      {
+        "phone": "Y",
+        "word": "brilliant",
+        "start": 0.78,
+        "end": 0.87
+      },
+      {
+        "phone": "AH",
+        "word": "brilliant",
+        "start": 0.87,
+        "end": 0.92
+      },
+      {
+        "phone": "N",
+        "word": "brilliant",
+        "start": 0.92,
+        "end": 0.97
+      },
+      {
+        "phone": "T",
+        "word": "brilliant",
+        "start": 0.97,
+        "end": 1.22
+      },
+      {
+        "phone": "W",
+        "word": "we",
+        "start": 1.22,
+        "end": 1.31
+      },
+      {
+        "phone": "IY",
+        "word": "we",
+        "start": 1.31,
+        "end": 1.34
+      },
+      {
+        "phone": "K",
+        "word": "can(2)",
+        "start": 1.34,
+        "end": 1.41
+      },
+      {
+        "phone": "AH",
+        "word": "can(2)",
+        "start": 1.41,
+        "end": 1.44
+      },
+      {
+        "phone": "N",
+        "word": "can(2)",
+        "start": 1.44,
+        "end": 1.48
+      },
+      {
+        "phone": "G",
+        "word": "go",
+        "start": 1.48,
+        "end": 1.54
+      },
+      {
+        "phone": "OW",
+        "word": "go",
+        "start": 1.54,
+        "end": 1.63
+      },
+      {
+        "phone": "HH",
+        "word": "home",
+        "start": 1.63,
+        "end": 1.75
+      },
+      {
+        "phone": "OW",
+        "word": "home",
+        "start": 1.75,
+        "end": 1.87
+      },
+      {
+        "phone": "M",
+        "word": "home",
+        "start": 1.87,
+        "end": 1.95
+      },
+      {
+        "phone": "ER",
+        "word": "early",
+        "start": 1.95,
+        "end": 2.19
+      },
+      {
+        "phone": "L",
+        "word": "early",
+        "start": 2.19,
+        "end": 2.3
+      },
+      {
+        "phone": "IY",
+        "word": "early",
+        "start": 2.3,
+        "end": 2.46
+      },
+      {
+        "phone": "SIL",
+        "word": "<sil>",
+        "start": 2.46,
+        "end": 2.92
+      }
+    ],
+    "words": [
+      {
+        "word": "<sil>",
+        "start": 0.0,
+        "end": 0.3
+      },
+      {
+        "word": "oh",
+        "start": 0.3,
+        "end": 0.5
+      },
+      {
+        "word": "brilliant",
+        "start": 0.5,
+        "end": 1.22
+      },
+      {
+        "word": "we",
+        "start": 1.22,
+        "end": 1.34
+      },
+      {
+        "word": "can(2)",
+        "start": 1.34,
+        "end": 1.48
+      },
+      {
+        "word": "go",
+        "start": 1.48,
+        "end": 1.63
+      },
+      {
+        "word": "home",
+        "start": 1.63,
+        "end": 1.95
+      },
+      {
+        "word": "early",
+        "start": 1.95,
+        "end": 2.46
+      },
+      {
+        "word": "<sil>",
+        "start": 2.46,
+        "end": 2.92
+      }
+    ],
+    "audio_seconds": 2.929375,
+    "emotion": "HAP"
+  },
+  {
+    "text": "wait you wanted me to give the presentation",
+    "phones": [
+      {
+        "phone": "SIL",
+        "word": "<sil>",
+        "start": 0.0,
+        "end": 0.28
+      },
+      {
+        "phone": "W",
+        "word": "wait",
+        "start": 0.28,
+        "end": 0.45
+      },
+      {
+        "phone": "EY",
+        "word": "wait",
+        "start": 0.45,
+        "end": 0.62
+      },
+      {
+        "phone": "T",
+        "word": "wait",
+        "start": 0.62,
+        "end": 0.71
+      },
+      {
+        "phone": "SIL",
+        "word": "<sil>",
+        "start": 0.71,
+        "end": 0.79
+      },
+      {
+        "phone": "Y",
+        "word": "you",
+        "start": 0.79,
+        "end": 0.89
+      },
+      {
+        "phone": "UW",
+        "word": "you",
+        "start": 0.89,
+        "end": 0.95
+      },
+      {
+        "phone": "W",
+        "word": "wanted",
+        "start": 0.95,
+        "end": 1.02
+      },
+      {
+        "phone": "AO",
+        "word": "wanted",
+        "start": 1.02,
+        "end": 1.14
+      },
+      {
+        "phone": "N",
+        "word": "wanted",
+        "start": 1.14,
+        "end": 1.17
+      },
+      {
+        "phone": "T",
+        "word": "wanted",
+        "start": 1.17,
+        "end": 1.2
+      },
+      {
+        "phone": "IH",
+        "word": "wanted",
+        "start": 1.2,
+        "end": 1.23
+      },
+      {
+        "phone": "D",
+        "word": "wanted",
+        "start": 1.23,
+        "end": 1.28
+      },
+      {
+        "phone": "M",
+        "word": "me",
+        "start": 1.28,
+        "end": 1.34
+      },
+      {
+        "phone": "IY",
+        "word": "me",
+        "start": 1.34,
+        "end": 1.41
+      },
+      {
+        "phone": "T",
+        "word": "to(3)",
+        "start": 1.41,
+        "end": 1.44
+      },
+      {
+        "phone": "AH",
+        "word": "to(3)",
+        "start": 1.44,
+        "end": 1.48
+      },
+      {
+        "phone": "G",
+        "word": "give",
+        "start": 1.48,
+        "end": 1.58
+      },
+      {
+        "phone": "IH",
+        "word": "give",
+        "start": 1.58,
+        "end": 1.63
+      },
+      {
+        "phone": "V",
+        "word": "give",
+        "start": 1.63,
+        "end": 1.71
+      },
+      {
+        "phone": "DH",
+        "word": "the",
+        "start": 1.71,
+        "end": 1.74
+      },
+      {
+        "phone": "AH",
+        "word": "the",
+        "start": 1.74,
+        "end": 1.78
+      },
+      {
+        "phone": "P",
+        "word": "presentation",
+        "start": 1.78,
+        "end": 1.88
+      },
+      {
+        "phone": "R",
+        "word": "presentation",
+        "start": 1.88,
+        "end": 1.93
+      },
+      {
+        "phone": "EH",
+        "word": "presentation",
+        "start": 1.93,
+        "end": 1.98
+      },
+      {
+        "phone": "Z",
+        "word": "presentation",
+        "start": 1.98,
+        "end": 2.06
+      },
+      {
+        "phone": "AH",
+        "word": "presentation",
+        "start": 2.06,
+        "end": 2.09
+      },
+      {
+        "phone": "N",
+        "word": "presentation",
+        "start": 2.09,
+        "end": 2.15
+      },
+      {
+        "phone": "T",
+        "word": "presentation",
+        "start": 2.15,
+        "end": 2.23
+      },
+      {
+        "phone": "EY",
+        "word": "presentation",
+        "start": 2.23,
+        "end": 2.36
+      },
+      {
+        "phone": "SH",
+        "word": "presentation",
+        "start": 2.36,
+        "end": 2.5
+      },
+      {
+        "phone": "AH",
+        "word": "presentation",
+        "start": 2.5,
+        "end": 2.58
+      },
+      {
+        "phone": "N",
+        "word": "presentation",
+        "start": 2.58,
+        "end": 2.7
+      },
+      {
+        "phone": "SIL",
+        "word": "<sil>",
+        "start": 2.7,
+        "end": 3.11
+      }
+    ],
+    "words": [
+      {
+        "word": "<sil>",
+        "start": 0.0,
+        "end": 0.28
+      },
+      {
+        "word": "wait",
+        "start": 0.28,
+        "end": 0.71
+      },
+      {
+        "word": "<sil>",
+        "start": 0.71,
+        "end": 0.79
+      },
+      {
+        "word": "you",
+        "start": 0.79,
+        "end": 0.95
+      },
+      {
+        "word": "wanted",
+        "start": 0.95,
+        "end": 1.28
+      },
+      {
+        "word": "me",
+        "start": 1.28,
+        "end": 1.41
+      },
+      {
+        "word": "to(3)",
+        "start": 1.41,
+        "end": 1.48
+      },
+      {
+        "word": "give",
+        "start": 1.48,
+        "end": 1.71
+      },
+      {
+        "word": "the",
+        "start": 1.71,
+        "end": 1.78
+      },
+      {
+        "word": "presentation",
+        "start": 1.78,
+        "end": 2.7
+      },
+      {
+        "word": "<sil>",
+        "start": 2.7,
+        "end": 3.11
+      }
+    ],
+    "audio_seconds": 3.121375,
+    "emotion": "FEA"
+  }
+]

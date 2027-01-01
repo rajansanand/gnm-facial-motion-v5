@@ -1,0 +1,26 @@
+[
+  {
+    "action": "NEU",
+    "start_frame": 0,
+    "end_frame": 170,
+    "caption": "I thought we were just here for the meeting.",
+    "start_seconds": 0.0,
+    "end_seconds": 2.8333333333333335
+  },
+  {
+    "action": "HAP",
+    "start_frame": 170,
+    "end_frame": 348,
+    "caption": "Oh, brilliant! We can go home early.",
+    "start_seconds": 2.8333333333333335,
+    "end_seconds": 5.791666666666667
+  },
+  {
+    "action": "FEA",
+    "start_frame": 348,
+    "end_frame": 535,
+    "caption": "Wait... you wanted me to give the presentation?",
+    "start_seconds": 5.791666666666667,
+    "end_seconds": 8.916666666666666
+  }
+]

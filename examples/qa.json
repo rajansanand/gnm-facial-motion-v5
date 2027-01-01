@@ -1,0 +1,33 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "unique_render_calls": 535,
+  "decoded_frames": 535,
+  "duration": "8.916667",
+  "audio_duration": "8.916000",
+  "decoded_audio_sha256": "6df91f1dab16f1ba2b23570f61f55ee029c9bc30a7d36956ff899763355444d3",
+  "audio_identical_to_v4": true,
+  "decoded_without_errors": true,
+  "blink_peak_gaps_mm": [
+    [
+      0.6610053945490986,
+      0.43899448279444897
+    ],
+    [
+      0.6762842493617338,
+      0.4237157425718374
+    ],
+    [
+      0.658729688003846,
+      0.4412701457495869
+    ],
+    [
+      0.6376344797594147,
+      0.462365556232875
+    ]
+  ],
+  "bilabial_mean_gap_mm": 0.3403213301937028,
+  "render_log": "bounds [-0.13813967 -0.13567245 -0.16956852] [0.13764432 0.20252168 0.07563172] center [-0.00024767  0.03342462 -0.0469684 ]\nFailed to create /home/agent/.cache/mesa_shader_cache for shader cache (Read-only file system)---disabling.\nFailed to create /home/agent/.cache/mesa_shader_cache_db for shader cache (Read-only file system)---disabling.\n0 0.22\n120 9.62\n240 17.93\n360 27.32\n480 38.74\nRender seconds 45.62909896700012\n",
+  "method": "60Hz facial rig samples; continuous interpolated V5 animation curves, recomputed 60Hz blink envelopes and phoneme/viseme layer. Real geometry re-rendered, no finished-frame duplication or optical-flow interpolation. Learned V5 acoustic model is still 15Hz."
+}

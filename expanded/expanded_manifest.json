@@ -1,0 +1,6554 @@
+[
+  {
+    "name": "1025_MTI_ANG_XX",
+    "actor": "1025",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1025_IOM_DIS_XX",
+    "actor": "1025",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1025_TIE_FEA_XX",
+    "actor": "1025",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1025_TSI_HAP_XX",
+    "actor": "1025",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1025_IEO_NEU_XX",
+    "actor": "1025",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1025_ITS_SAD_XX",
+    "actor": "1025",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1037_TSI_ANG_XX",
+    "actor": "1037",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1037_IWL_DIS_XX",
+    "actor": "1037",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1037_DFA_FEA_XX",
+    "actor": "1037",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1037_TAI_HAP_XX",
+    "actor": "1037",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1037_MTI_NEU_XX",
+    "actor": "1037",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1037_MTI_SAD_XX",
+    "actor": "1037",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1053_IWW_ANG_XX",
+    "actor": "1053",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1053_TIE_DIS_XX",
+    "actor": "1053",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1053_MTI_FEA_XX",
+    "actor": "1053",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1053_IWW_HAP_XX",
+    "actor": "1053",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1053_IEO_NEU_XX",
+    "actor": "1053",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1053_WSI_SAD_XX",
+    "actor": "1053",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1056_IOM_ANG_XX",
+    "actor": "1056",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1056_DFA_DIS_XX",
+    "actor": "1056",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1056_IOM_FEA_XX",
+    "actor": "1056",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1056_ITH_HAP_XX",
+    "actor": "1056",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1056_MTI_NEU_XX",
+    "actor": "1056",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1056_IOM_SAD_XX",
+    "actor": "1056",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1005_ITH_ANG_XX",
+    "actor": "1005",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1005_TSI_DIS_XX",
+    "actor": "1005",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1005_TSI_FEA_XX",
+    "actor": "1005",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1005_MTI_HAP_XX",
+    "actor": "1005",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1005_TAI_NEU_XX",
+    "actor": "1005",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1005_WSI_SAD_XX",
+    "actor": "1005",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1044_TAI_ANG_XX",
+    "actor": "1044",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1044_TAI_DIS_XX",
+    "actor": "1044",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1044_IWL_FEA_XX",
+    "actor": "1044",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1044_IOM_HAP_XX",
+    "actor": "1044",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1044_MTI_NEU_XX",
+    "actor": "1044",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1044_WSI_SAD_XX",
+    "actor": "1044",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1002_IWL_ANG_XX",
+    "actor": "1002",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1002_TAI_DIS_XX",
+    "actor": "1002",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1002_DFA_FEA_XX",
+    "actor": "1002",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1002_ITH_HAP_XX",
+    "actor": "1002",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1002_WSI_NEU_XX",
+    "actor": "1002",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1002_IWL_SAD_XX",
+    "actor": "1002",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1013_ITS_ANG_XX",
+    "actor": "1013",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1013_TIE_DIS_XX",
+    "actor": "1013",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1013_IWW_FEA_XX",
+    "actor": "1013",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1013_IWL_HAP_XX",
+    "actor": "1013",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1013_IOM_NEU_XX",
+    "actor": "1013",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1013_ITS_SAD_XX",
+    "actor": "1013",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1057_TSI_ANG_XX",
+    "actor": "1057",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1057_IWW_DIS_XX",
+    "actor": "1057",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1057_TAI_FEA_XX",
+    "actor": "1057",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1057_DFA_HAP_XX",
+    "actor": "1057",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1057_IWL_NEU_XX",
+    "actor": "1057",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1057_DFA_SAD_XX",
+    "actor": "1057",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1079_ITS_ANG_XX",
+    "actor": "1079",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1079_IWW_DIS_XX",
+    "actor": "1079",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1079_TSI_FEA_XX",
+    "actor": "1079",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1079_TSI_HAP_XX",
+    "actor": "1079",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1079_IOM_NEU_XX",
+    "actor": "1079",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1079_MTI_SAD_XX",
+    "actor": "1079",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1081_TAI_ANG_XX",
+    "actor": "1081",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1081_TAI_DIS_XX",
+    "actor": "1081",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1081_TIE_FEA_XX",
+    "actor": "1081",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1081_IWW_HAP_XX",
+    "actor": "1081",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1081_DFA_NEU_XX",
+    "actor": "1081",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1081_TSI_SAD_XX",
+    "actor": "1081",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1082_TAI_ANG_XX",
+    "actor": "1082",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1082_ITS_DIS_XX",
+    "actor": "1082",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1082_TAI_FEA_XX",
+    "actor": "1082",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1082_DFA_HAP_XX",
+    "actor": "1082",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1082_DFA_NEU_XX",
+    "actor": "1082",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1082_TAI_SAD_XX",
+    "actor": "1082",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1083_ITH_ANG_XX",
+    "actor": "1083",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1083_MTI_DIS_XX",
+    "actor": "1083",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1083_TIE_FEA_XX",
+    "actor": "1083",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1083_TIE_HAP_XX",
+    "actor": "1083",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1083_ITS_NEU_XX",
+    "actor": "1083",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1083_TSI_SAD_XX",
+    "actor": "1083",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1051_IOM_ANG_XX",
+    "actor": "1051",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1051_IOM_DIS_XX",
+    "actor": "1051",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1051_IWL_FEA_XX",
+    "actor": "1051",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1051_WSI_HAP_XX",
+    "actor": "1051",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1051_WSI_NEU_XX",
+    "actor": "1051",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1051_IWL_SAD_XX",
+    "actor": "1051",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1038_TSI_ANG_XX",
+    "actor": "1038",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1038_ITH_DIS_XX",
+    "actor": "1038",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1038_TAI_FEA_XX",
+    "actor": "1038",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1038_ITS_HAP_XX",
+    "actor": "1038",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1038_ITH_NEU_XX",
+    "actor": "1038",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1038_IWL_SAD_XX",
+    "actor": "1038",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1066_DFA_ANG_XX",
+    "actor": "1066",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1066_ITS_DIS_XX",
+    "actor": "1066",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1066_IWL_FEA_XX",
+    "actor": "1066",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1066_IWL_HAP_XX",
+    "actor": "1066",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1066_IEO_NEU_XX",
+    "actor": "1066",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1066_DFA_SAD_XX",
+    "actor": "1066",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1022_MTI_ANG_XX",
+    "actor": "1022",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1022_MTI_DIS_XX",
+    "actor": "1022",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1022_MTI_FEA_XX",
+    "actor": "1022",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1022_ITH_HAP_XX",
+    "actor": "1022",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1022_TSI_NEU_XX",
+    "actor": "1022",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1022_MTI_SAD_XX",
+    "actor": "1022",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1035_ITS_ANG_XX",
+    "actor": "1035",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1035_MTI_DIS_XX",
+    "actor": "1035",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1035_TIE_FEA_XX",
+    "actor": "1035",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1035_ITS_HAP_XX",
+    "actor": "1035",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1035_IOM_NEU_XX",
+    "actor": "1035",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1035_MTI_SAD_XX",
+    "actor": "1035",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1067_TIE_ANG_XX",
+    "actor": "1067",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1067_DFA_DIS_XX",
+    "actor": "1067",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1067_ITS_FEA_XX",
+    "actor": "1067",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1067_TSI_HAP_XX",
+    "actor": "1067",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1067_DFA_NEU_XX",
+    "actor": "1067",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1067_MTI_SAD_XX",
+    "actor": "1067",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1024_TAI_ANG_XX",
+    "actor": "1024",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1024_IWW_DIS_XX",
+    "actor": "1024",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1024_WSI_FEA_XX",
+    "actor": "1024",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1024_TIE_HAP_XX",
+    "actor": "1024",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1024_IWW_NEU_XX",
+    "actor": "1024",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1024_ITS_SAD_XX",
+    "actor": "1024",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1029_TIE_ANG_XX",
+    "actor": "1029",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1029_MTI_DIS_XX",
+    "actor": "1029",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1029_MTI_FEA_XX",
+    "actor": "1029",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1029_MTI_HAP_XX",
+    "actor": "1029",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1029_DFA_NEU_XX",
+    "actor": "1029",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1029_IOM_SAD_XX",
+    "actor": "1029",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1031_DFA_ANG_XX",
+    "actor": "1031",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1031_TIE_DIS_XX",
+    "actor": "1031",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1031_MTI_FEA_XX",
+    "actor": "1031",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1031_TAI_HAP_XX",
+    "actor": "1031",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1031_MTI_NEU_XX",
+    "actor": "1031",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1031_TSI_SAD_XX",
+    "actor": "1031",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1064_TAI_ANG_XX",
+    "actor": "1064",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1064_TAI_DIS_XX",
+    "actor": "1064",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1064_IWW_FEA_XX",
+    "actor": "1064",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1064_ITS_HAP_XX",
+    "actor": "1064",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1064_MTI_NEU_XX",
+    "actor": "1064",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1064_IWL_SAD_XX",
+    "actor": "1064",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1027_WSI_ANG_XX",
+    "actor": "1027",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1027_MTI_DIS_XX",
+    "actor": "1027",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1027_DFA_FEA_XX",
+    "actor": "1027",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1027_IOM_HAP_XX",
+    "actor": "1027",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1027_TIE_NEU_XX",
+    "actor": "1027",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1027_MTI_SAD_XX",
+    "actor": "1027",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1052_IWW_ANG_XX",
+    "actor": "1052",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1052_IWW_DIS_XX",
+    "actor": "1052",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1052_IWL_FEA_XX",
+    "actor": "1052",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1052_DFA_HAP_XX",
+    "actor": "1052",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1052_TIE_NEU_XX",
+    "actor": "1052",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1052_TIE_SAD_XX",
+    "actor": "1052",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1049_DFA_ANG_XX",
+    "actor": "1049",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1049_TSI_DIS_XX",
+    "actor": "1049",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1049_IWW_FEA_XX",
+    "actor": "1049",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1049_IWL_HAP_XX",
+    "actor": "1049",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1049_IEO_NEU_XX",
+    "actor": "1049",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1049_WSI_SAD_XX",
+    "actor": "1049",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1076_TSI_ANG_XX",
+    "actor": "1076",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1076_ITS_DIS_XX",
+    "actor": "1076",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1076_IWL_FEA_XX",
+    "actor": "1076",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1076_IWW_HAP_XX",
+    "actor": "1076",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1076_TSI_NEU_XX",
+    "actor": "1076",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1076_TSI_SAD_XX",
+    "actor": "1076",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1070_IWW_ANG_XX",
+    "actor": "1070",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1070_TIE_DIS_XX",
+    "actor": "1070",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1070_MTI_FEA_XX",
+    "actor": "1070",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1070_TIE_HAP_XX",
+    "actor": "1070",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1070_TIE_NEU_XX",
+    "actor": "1070",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1070_IWW_SAD_XX",
+    "actor": "1070",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1009_WSI_ANG_XX",
+    "actor": "1009",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1009_TAI_DIS_XX",
+    "actor": "1009",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1009_IWW_FEA_XX",
+    "actor": "1009",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1009_IWL_HAP_XX",
+    "actor": "1009",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1009_IWL_NEU_XX",
+    "actor": "1009",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1009_TIE_SAD_XX",
+    "actor": "1009",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1003_IWW_ANG_XX",
+    "actor": "1003",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1003_IOM_DIS_XX",
+    "actor": "1003",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1003_MTI_FEA_XX",
+    "actor": "1003",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1003_TSI_HAP_XX",
+    "actor": "1003",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1003_ITH_NEU_XX",
+    "actor": "1003",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1003_TIE_SAD_XX",
+    "actor": "1003",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1018_WSI_ANG_XX",
+    "actor": "1018",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1018_TSI_DIS_XX",
+    "actor": "1018",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1018_IOM_FEA_XX",
+    "actor": "1018",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1018_DFA_HAP_XX",
+    "actor": "1018",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1018_TSI_NEU_XX",
+    "actor": "1018",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1018_MTI_SAD_XX",
+    "actor": "1018",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1072_TSI_ANG_XX",
+    "actor": "1072",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1072_TSI_DIS_XX",
+    "actor": "1072",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1072_ITH_FEA_XX",
+    "actor": "1072",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1072_WSI_HAP_XX",
+    "actor": "1072",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1072_WSI_NEU_XX",
+    "actor": "1072",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1072_IWW_SAD_XX",
+    "actor": "1072",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1074_MTI_ANG_XX",
+    "actor": "1074",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1074_IWW_DIS_XX",
+    "actor": "1074",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1074_ITS_FEA_XX",
+    "actor": "1074",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1074_IOM_HAP_XX",
+    "actor": "1074",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1074_IWW_NEU_XX",
+    "actor": "1074",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1074_ITH_SAD_XX",
+    "actor": "1074",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1047_DFA_ANG_XX",
+    "actor": "1047",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1047_IWL_DIS_XX",
+    "actor": "1047",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1047_IOM_FEA_XX",
+    "actor": "1047",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1047_WSI_HAP_XX",
+    "actor": "1047",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1047_TIE_NEU_XX",
+    "actor": "1047",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1047_TSI_SAD_XX",
+    "actor": "1047",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1017_IOM_ANG_XX",
+    "actor": "1017",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1017_ITS_DIS_XX",
+    "actor": "1017",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1017_TIE_FEA_XX",
+    "actor": "1017",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1017_WSI_HAP_XX",
+    "actor": "1017",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1017_IWW_NEU_XX",
+    "actor": "1017",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1017_ITH_SAD_XX",
+    "actor": "1017",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1077_TIE_ANG_XX",
+    "actor": "1077",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1077_IOM_DIS_XX",
+    "actor": "1077",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1077_ITH_FEA_XX",
+    "actor": "1077",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1077_TSI_HAP_XX",
+    "actor": "1077",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1077_TAI_NEU_XX",
+    "actor": "1077",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1077_TSI_SAD_XX",
+    "actor": "1077",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1054_IWW_ANG_XX",
+    "actor": "1054",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1054_IWW_DIS_XX",
+    "actor": "1054",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1054_IOM_FEA_XX",
+    "actor": "1054",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1054_IOM_HAP_XX",
+    "actor": "1054",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1054_TAI_NEU_XX",
+    "actor": "1054",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1054_TIE_SAD_XX",
+    "actor": "1054",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1011_TSI_ANG_XX",
+    "actor": "1011",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1011_DFA_DIS_XX",
+    "actor": "1011",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1011_TIE_FEA_XX",
+    "actor": "1011",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1011_DFA_HAP_XX",
+    "actor": "1011",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1011_TSI_NEU_XX",
+    "actor": "1011",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1011_IOM_SAD_XX",
+    "actor": "1011",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1041_ITH_ANG_XX",
+    "actor": "1041",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1041_DFA_DIS_XX",
+    "actor": "1041",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1041_MTI_FEA_XX",
+    "actor": "1041",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1041_TSI_HAP_XX",
+    "actor": "1041",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1041_IEO_NEU_XX",
+    "actor": "1041",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1041_TAI_SAD_XX",
+    "actor": "1041",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1019_MTI_ANG_XX",
+    "actor": "1019",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1019_IWL_DIS_XX",
+    "actor": "1019",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1019_ITS_FEA_XX",
+    "actor": "1019",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1019_ITS_HAP_XX",
+    "actor": "1019",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1019_IEO_NEU_XX",
+    "actor": "1019",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1019_IWL_SAD_XX",
+    "actor": "1019",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1030_TSI_FEA_XX",
+    "actor": "1030",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1034_IWW_SAD_XX",
+    "actor": "1034",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1056_IEO_SAD_HI",
+    "actor": "1056",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1037_WSI_FEA_XX",
+    "actor": "1037",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1064_TIE_FEA_XX",
+    "actor": "1064",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1045_IOM_SAD_XX",
+    "actor": "1045",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1022_TIE_SAD_XX",
+    "actor": "1022",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1014_WSI_FEA_XX",
+    "actor": "1014",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1080_DFA_NEU_XX",
+    "actor": "1080",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1013_IEO_FEA_LO",
+    "actor": "1013",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1005_IEO_NEU_XX",
+    "actor": "1005",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1022_TIE_NEU_XX",
+    "actor": "1022",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1021_ITH_DIS_XX",
+    "actor": "1021",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1085_TIE_DIS_XX",
+    "actor": "1085",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1059_ITH_SAD_XX",
+    "actor": "1059",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1020_IWW_SAD_XX",
+    "actor": "1020",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1060_TIE_DIS_XX",
+    "actor": "1060",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1042_TSI_HAP_XX",
+    "actor": "1042",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1084_WSI_DIS_XX",
+    "actor": "1084",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1019_DFA_SAD_XX",
+    "actor": "1019",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1026_TAI_NEU_XX",
+    "actor": "1026",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1091_IOM_NEU_XX",
+    "actor": "1091",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1091_IWL_SAD_XX",
+    "actor": "1091",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1048_ITH_SAD_XX",
+    "actor": "1048",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1008_IOM_NEU_XX",
+    "actor": "1008",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1044_TSI_HAP_XX",
+    "actor": "1044",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1018_IEO_DIS_HI",
+    "actor": "1018",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1065_TIE_DIS_XX",
+    "actor": "1065",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1006_IEO_FEA_MD",
+    "actor": "1006",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1088_TSI_ANG_XX",
+    "actor": "1088",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1088_IEO_DIS_LO",
+    "actor": "1088",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1073_DFA_ANG_XX",
+    "actor": "1073",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1056_ITS_FEA_XX",
+    "actor": "1056",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1071_ITH_ANG_XX",
+    "actor": "1071",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1051_IWL_DIS_XX",
+    "actor": "1051",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1050_WSI_DIS_XX",
+    "actor": "1050",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1004_TIE_DIS_XX",
+    "actor": "1004",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1013_IWL_SAD_XX",
+    "actor": "1013",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1026_IWL_SAD_XX",
+    "actor": "1026",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1038_TAI_HAP_XX",
+    "actor": "1038",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1046_TAI_DIS_XX",
+    "actor": "1046",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1042_ITH_DIS_XX",
+    "actor": "1042",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1027_TSI_NEU_XX",
+    "actor": "1027",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1030_IEO_HAP_LO",
+    "actor": "1030",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1086_WSI_ANG_XX",
+    "actor": "1086",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1008_IOM_SAD_XX",
+    "actor": "1008",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1079_TIE_DIS_XX",
+    "actor": "1079",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1053_IEO_FEA_MD",
+    "actor": "1053",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1077_IWW_HAP_XX",
+    "actor": "1077",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1026_IWW_ANG_XX",
+    "actor": "1026",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1036_TIE_ANG_XX",
+    "actor": "1036",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1031_TSI_FEA_XX",
+    "actor": "1031",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1010_TIE_DIS_XX",
+    "actor": "1010",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1089_TIE_FEA_XX",
+    "actor": "1089",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1045_IOM_FEA_XX",
+    "actor": "1045",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1086_DFA_HAP_XX",
+    "actor": "1086",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1075_TAI_ANG_XX",
+    "actor": "1075",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1024_ITH_HAP_XX",
+    "actor": "1024",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1068_IEO_FEA_LO",
+    "actor": "1068",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1016_IWL_HAP_XX",
+    "actor": "1016",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1048_WSI_ANG_XX",
+    "actor": "1048",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1067_IOM_DIS_XX",
+    "actor": "1067",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1060_TIE_SAD_XX",
+    "actor": "1060",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1038_TSI_FEA_XX",
+    "actor": "1038",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1063_ITH_SAD_XX",
+    "actor": "1063",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1016_TAI_FEA_XX",
+    "actor": "1016",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1061_ITH_ANG_XX",
+    "actor": "1061",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1071_IEO_FEA_MD",
+    "actor": "1071",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1090_WSI_NEU_XX",
+    "actor": "1090",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1017_DFA_HAP_XX",
+    "actor": "1017",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1025_TIE_NEU_XX",
+    "actor": "1025",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1022_IWW_ANG_XX",
+    "actor": "1022",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1067_IEO_FEA_HI",
+    "actor": "1067",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1012_TSI_SAD_XX",
+    "actor": "1012",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1021_IEO_HAP_MD",
+    "actor": "1021",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1056_WSI_NEU_XX",
+    "actor": "1056",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1087_IOM_DIS_XX",
+    "actor": "1087",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1051_IEO_FEA_LO",
+    "actor": "1051",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1013_ITS_NEU_XX",
+    "actor": "1013",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1034_TAI_NEU_XX",
+    "actor": "1034",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1066_TSI_DIS_XX",
+    "actor": "1066",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1060_IEO_FEA_LO",
+    "actor": "1060",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1080_IWW_FEA_XX",
+    "actor": "1080",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1075_WSI_NEU_XX",
+    "actor": "1075",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1080_IEO_ANG_HI",
+    "actor": "1080",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1036_WSI_SAD_XX",
+    "actor": "1036",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1031_ITS_SAD_XX",
+    "actor": "1031",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1088_DFA_HAP_XX",
+    "actor": "1088",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1074_ITS_HAP_XX",
+    "actor": "1074",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1062_IEO_SAD_HI",
+    "actor": "1062",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1011_IEO_HAP_LO",
+    "actor": "1011",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1029_TAI_FEA_XX",
+    "actor": "1029",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1062_IEO_DIS_MD",
+    "actor": "1062",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1063_TSI_SAD_XX",
+    "actor": "1063",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1055_TSI_DIS_XX",
+    "actor": "1055",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1013_IEO_DIS_MD",
+    "actor": "1013",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1006_ITH_DIS_XX",
+    "actor": "1006",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1067_IWW_HAP_XX",
+    "actor": "1067",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1080_ITS_ANG_XX",
+    "actor": "1080",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1081_TSI_ANG_XX",
+    "actor": "1081",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1061_TSI_SAD_XX",
+    "actor": "1061",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1011_TIE_DIS_XX",
+    "actor": "1011",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1047_ITS_DIS_XX",
+    "actor": "1047",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1002_IEO_SAD_LO",
+    "actor": "1002",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1030_TIE_NEU_XX",
+    "actor": "1030",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1055_IOM_HAP_XX",
+    "actor": "1055",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1047_IEO_SAD_HI",
+    "actor": "1047",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1090_ITH_NEU_XX",
+    "actor": "1090",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1016_TAI_SAD_XX",
+    "actor": "1016",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1085_MTI_SAD_XX",
+    "actor": "1085",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1087_DFA_DIS_XX",
+    "actor": "1087",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1033_IWW_NEU_XX",
+    "actor": "1033",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1056_IEO_HAP_HI",
+    "actor": "1056",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1069_WSI_ANG_XX",
+    "actor": "1069",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1059_IWL_HAP_XX",
+    "actor": "1059",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1023_IWL_DIS_XX",
+    "actor": "1023",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1047_TSI_FEA_XX",
+    "actor": "1047",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1030_ITH_ANG_XX",
+    "actor": "1030",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1065_TSI_HAP_XX",
+    "actor": "1065",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1040_TSI_FEA_XX",
+    "actor": "1040",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1052_IWW_NEU_XX",
+    "actor": "1052",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1060_ITH_HAP_XX",
+    "actor": "1060",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1081_ITS_NEU_XX",
+    "actor": "1081",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1071_ITH_HAP_XX",
+    "actor": "1071",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1051_DFA_NEU_XX",
+    "actor": "1051",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1088_TAI_ANG_XX",
+    "actor": "1088",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1087_IEO_FEA_HI",
+    "actor": "1087",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1009_IEO_ANG_HI",
+    "actor": "1009",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1082_IEO_SAD_HI",
+    "actor": "1082",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1062_IWL_ANG_XX",
+    "actor": "1062",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1047_WSI_NEU_XX",
+    "actor": "1047",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1069_TAI_DIS_XX",
+    "actor": "1069",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1043_IWW_FEA_XX",
+    "actor": "1043",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1049_ITS_FEA_XX",
+    "actor": "1049",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1058_ITH_SAD_XX",
+    "actor": "1058",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1030_MTI_SAD_XX",
+    "actor": "1030",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1029_ITS_SAD_XX",
+    "actor": "1029",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1041_IOM_DIS_XX",
+    "actor": "1041",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1032_WSI_ANG_XX",
+    "actor": "1032",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1066_TAI_HAP_XX",
+    "actor": "1066",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1076_ITS_HAP_XX",
+    "actor": "1076",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1085_DFA_NEU_XX",
+    "actor": "1085",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1061_IEO_DIS_HI",
+    "actor": "1061",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1044_IEO_DIS_LO",
+    "actor": "1044",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1061_MTI_HAP_XX",
+    "actor": "1061",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1015_IEO_FEA_MD",
+    "actor": "1015",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1008_TIE_HAP_XX",
+    "actor": "1008",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1086_IEO_DIS_MD",
+    "actor": "1086",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1055_WSI_HAP_XX",
+    "actor": "1055",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1059_WSI_NEU_XX",
+    "actor": "1059",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1028_WSI_NEU_XX",
+    "actor": "1028",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1071_IEO_HAP_LO",
+    "actor": "1071",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1081_IWW_SAD_XX",
+    "actor": "1081",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1085_IEO_HAP_LO",
+    "actor": "1085",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1050_WSI_NEU_XX",
+    "actor": "1050",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1042_TIE_NEU_XX",
+    "actor": "1042",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1016_IEO_ANG_HI",
+    "actor": "1016",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1019_IWL_HAP_XX",
+    "actor": "1019",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1007_ITS_HAP_XX",
+    "actor": "1007",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1087_WSI_HAP_XX",
+    "actor": "1087",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1087_IWL_NEU_XX",
+    "actor": "1087",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1065_IOM_SAD_XX",
+    "actor": "1065",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1009_IOM_NEU_XX",
+    "actor": "1009",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1055_TIE_ANG_XX",
+    "actor": "1055",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1001_IWW_DIS_XX",
+    "actor": "1001",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1070_TIE_FEA_XX",
+    "actor": "1070",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1021_IWL_NEU_XX",
+    "actor": "1021",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1031_DFA_NEU_XX",
+    "actor": "1031",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1036_ITS_HAP_XX",
+    "actor": "1036",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1035_DFA_DIS_XX",
+    "actor": "1035",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1067_IWL_SAD_XX",
+    "actor": "1067",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1057_WSI_HAP_XX",
+    "actor": "1057",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1050_MTI_NEU_XX",
+    "actor": "1050",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1068_IOM_SAD_XX",
+    "actor": "1068",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1004_MTI_ANG_XX",
+    "actor": "1004",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1087_IWW_SAD_XX",
+    "actor": "1087",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1056_IOM_DIS_XX",
+    "actor": "1056",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1023_TIE_NEU_XX",
+    "actor": "1023",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1048_IWL_HAP_XX",
+    "actor": "1048",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1015_IEO_SAD_MD",
+    "actor": "1015",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1091_IOM_DIS_XX",
+    "actor": "1091",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1048_TAI_FEA_XX",
+    "actor": "1048",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1078_IOM_DIS_XX",
+    "actor": "1078",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1021_IOM_HAP_XX",
+    "actor": "1021",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1091_TSI_ANG_XX",
+    "actor": "1091",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1019_TIE_FEA_XX",
+    "actor": "1019",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1082_IEO_HAP_LO",
+    "actor": "1082",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1065_DFA_ANG_XX",
+    "actor": "1065",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1008_IEO_HAP_HI",
+    "actor": "1008",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1090_WSI_FEA_XX",
+    "actor": "1090",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1084_DFA_DIS_XX",
+    "actor": "1084",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1086_MTI_SAD_XX",
+    "actor": "1086",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1062_IOM_HAP_XX",
+    "actor": "1062",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1014_ITS_NEU_XX",
+    "actor": "1014",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1052_IEO_DIS_MD",
+    "actor": "1052",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1023_IWW_DIS_XX",
+    "actor": "1023",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1091_IWL_NEU_XX",
+    "actor": "1091",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1048_IOM_NEU_XX",
+    "actor": "1048",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1034_MTI_FEA_XX",
+    "actor": "1034",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1038_IWL_DIS_XX",
+    "actor": "1038",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1090_IOM_HAP_XX",
+    "actor": "1090",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1015_WSI_NEU_XX",
+    "actor": "1015",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1064_IWL_NEU_XX",
+    "actor": "1064",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1061_WSI_NEU_XX",
+    "actor": "1061",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1041_TSI_SAD_XX",
+    "actor": "1041",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1015_IOM_DIS_XX",
+    "actor": "1015",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1006_TSI_ANG_XX",
+    "actor": "1006",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1089_DFA_FEA_XX",
+    "actor": "1089",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1039_WSI_ANG_XX",
+    "actor": "1039",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1042_IEO_FEA_MD",
+    "actor": "1042",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1033_IWW_FEA_XX",
+    "actor": "1033",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1040_IOM_ANG_XX",
+    "actor": "1040",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1061_TSI_HAP_XX",
+    "actor": "1061",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1086_TSI_FEA_XX",
+    "actor": "1086",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1008_IEO_FEA_LO",
+    "actor": "1008",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1060_ITH_NEU_XX",
+    "actor": "1060",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1063_IOM_ANG_XX",
+    "actor": "1063",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1053_TAI_SAD_XX",
+    "actor": "1053",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1084_IWW_ANG_XX",
+    "actor": "1084",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1004_IEO_SAD_LO",
+    "actor": "1004",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1023_DFA_HAP_XX",
+    "actor": "1023",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1079_TIE_HAP_XX",
+    "actor": "1079",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1054_TSI_SAD_XX",
+    "actor": "1054",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1020_TSI_FEA_XX",
+    "actor": "1020",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1010_IOM_HAP_XX",
+    "actor": "1010",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1028_TAI_SAD_XX",
+    "actor": "1028",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1083_ITS_FEA_XX",
+    "actor": "1083",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1033_TSI_SAD_XX",
+    "actor": "1033",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1058_MTI_NEU_XX",
+    "actor": "1058",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1030_IEO_SAD_HI",
+    "actor": "1030",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1040_IEO_FEA_HI",
+    "actor": "1040",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1043_IOM_NEU_XX",
+    "actor": "1043",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1043_TSI_NEU_XX",
+    "actor": "1043",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1076_DFA_SAD_XX",
+    "actor": "1076",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1001_TIE_NEU_XX",
+    "actor": "1001",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1078_IWW_HAP_XX",
+    "actor": "1078",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1024_MTI_DIS_XX",
+    "actor": "1024",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1046_ITS_NEU_XX",
+    "actor": "1046",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1083_ITH_SAD_XX",
+    "actor": "1083",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1011_IEO_SAD_LO",
+    "actor": "1011",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1057_IEO_SAD_HI",
+    "actor": "1057",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1085_ITH_FEA_XX",
+    "actor": "1085",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1027_DFA_HAP_XX",
+    "actor": "1027",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1006_TAI_SAD_XX",
+    "actor": "1006",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1091_IOM_HAP_XX",
+    "actor": "1091",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1020_TAI_HAP_XX",
+    "actor": "1020",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1040_WSI_DIS_XX",
+    "actor": "1040",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1084_IWW_SAD_XX",
+    "actor": "1084",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1015_WSI_HAP_XX",
+    "actor": "1015",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1044_IEO_SAD_MD",
+    "actor": "1044",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1030_IEO_ANG_HI",
+    "actor": "1030",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1017_MTI_FEA_XX",
+    "actor": "1017",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1045_DFA_DIS_XX",
+    "actor": "1045",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1039_TIE_HAP_XX",
+    "actor": "1039",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1014_MTI_FEA_XX",
+    "actor": "1014",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1014_IWW_ANG_XX",
+    "actor": "1014",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1004_IEO_HAP_HI",
+    "actor": "1004",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1055_IWW_FEA_XX",
+    "actor": "1055",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1041_TIE_FEA_XX",
+    "actor": "1041",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1048_IOM_FEA_XX",
+    "actor": "1048",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1075_TSI_SAD_XX",
+    "actor": "1075",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1012_MTI_SAD_XX",
+    "actor": "1012",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1048_IOM_DIS_XX",
+    "actor": "1048",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1027_ITS_SAD_XX",
+    "actor": "1027",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1006_TSI_FEA_XX",
+    "actor": "1006",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1011_TIE_NEU_XX",
+    "actor": "1011",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1064_ITH_DIS_XX",
+    "actor": "1064",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1065_IWW_DIS_XX",
+    "actor": "1065",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1028_DFA_HAP_XX",
+    "actor": "1028",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1007_ITH_DIS_XX",
+    "actor": "1007",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1060_TAI_NEU_XX",
+    "actor": "1060",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1085_MTI_ANG_XX",
+    "actor": "1085",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1017_IEO_NEU_XX",
+    "actor": "1017",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1073_ITH_NEU_XX",
+    "actor": "1073",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1010_TSI_ANG_XX",
+    "actor": "1010",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1008_TSI_SAD_XX",
+    "actor": "1008",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1021_IEO_SAD_HI",
+    "actor": "1021",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1001_ITH_DIS_XX",
+    "actor": "1001",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1008_IWL_FEA_XX",
+    "actor": "1008",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1071_TSI_NEU_XX",
+    "actor": "1071",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1085_ITS_ANG_XX",
+    "actor": "1085",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1073_IOM_DIS_XX",
+    "actor": "1073",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1058_WSI_NEU_XX",
+    "actor": "1058",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1067_DFA_ANG_XX",
+    "actor": "1067",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1040_TAI_HAP_XX",
+    "actor": "1040",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1085_IEO_SAD_MD",
+    "actor": "1085",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1059_IWW_SAD_XX",
+    "actor": "1059",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1005_DFA_DIS_XX",
+    "actor": "1005",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1046_MTI_FEA_XX",
+    "actor": "1046",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1039_TSI_SAD_XX",
+    "actor": "1039",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1070_TIE_ANG_XX",
+    "actor": "1070",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1063_IEO_FEA_LO",
+    "actor": "1063",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1075_ITS_FEA_XX",
+    "actor": "1075",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1017_ITS_SAD_XX",
+    "actor": "1017",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1043_TIE_ANG_XX",
+    "actor": "1043",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1004_ITS_DIS_XX",
+    "actor": "1004",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1018_ITH_ANG_XX",
+    "actor": "1018",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1006_IWL_SAD_XX",
+    "actor": "1006",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1063_IEO_HAP_LO",
+    "actor": "1063",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1069_IWW_HAP_XX",
+    "actor": "1069",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1034_IEO_HAP_HI",
+    "actor": "1034",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1087_IEO_ANG_HI",
+    "actor": "1087",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1053_MTI_NEU_XX",
+    "actor": "1053",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1030_TAI_NEU_XX",
+    "actor": "1030",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1033_MTI_SAD_XX",
+    "actor": "1033",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1033_IEO_HAP_MD",
+    "actor": "1033",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1087_IWW_HAP_XX",
+    "actor": "1087",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1026_IWL_DIS_XX",
+    "actor": "1026",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1069_WSI_SAD_XX",
+    "actor": "1069",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1036_IWW_FEA_XX",
+    "actor": "1036",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1040_TAI_NEU_XX",
+    "actor": "1040",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1040_IEO_HAP_LO",
+    "actor": "1040",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1069_IOM_ANG_XX",
+    "actor": "1069",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1016_IEO_NEU_XX",
+    "actor": "1016",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1025_IEO_SAD_MD",
+    "actor": "1025",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1046_IWL_HAP_XX",
+    "actor": "1046",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1069_IEO_SAD_LO",
+    "actor": "1069",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1081_WSI_FEA_XX",
+    "actor": "1081",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1075_IEO_HAP_HI",
+    "actor": "1075",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1078_DFA_DIS_XX",
+    "actor": "1078",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1026_MTI_NEU_XX",
+    "actor": "1026",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1023_TIE_ANG_XX",
+    "actor": "1023",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1008_IWW_DIS_XX",
+    "actor": "1008",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1091_IWW_DIS_XX",
+    "actor": "1091",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1008_IEO_ANG_LO",
+    "actor": "1008",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1073_ITH_DIS_XX",
+    "actor": "1073",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1003_ITH_HAP_XX",
+    "actor": "1003",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1088_ITH_NEU_XX",
+    "actor": "1088",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1078_IEO_NEU_XX",
+    "actor": "1078",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1007_IEO_NEU_XX",
+    "actor": "1007",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1005_MTI_ANG_XX",
+    "actor": "1005",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1031_IEO_ANG_LO",
+    "actor": "1031",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1024_ITH_SAD_XX",
+    "actor": "1024",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1026_TIE_HAP_XX",
+    "actor": "1026",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1007_TAI_NEU_XX",
+    "actor": "1007",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1063_IEO_DIS_HI",
+    "actor": "1063",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1037_MTI_DIS_XX",
+    "actor": "1037",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1023_IOM_SAD_XX",
+    "actor": "1023",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1064_WSI_SAD_XX",
+    "actor": "1064",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1074_ITS_DIS_XX",
+    "actor": "1074",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1068_IEO_FEA_HI",
+    "actor": "1068",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1037_DFA_NEU_XX",
+    "actor": "1037",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1070_IEO_HAP_LO",
+    "actor": "1070",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1037_DFA_ANG_XX",
+    "actor": "1037",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1010_DFA_FEA_XX",
+    "actor": "1010",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1020_MTI_FEA_XX",
+    "actor": "1020",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1002_ITS_DIS_XX",
+    "actor": "1002",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1024_IWL_ANG_XX",
+    "actor": "1024",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1015_DFA_ANG_XX",
+    "actor": "1015",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1051_TAI_ANG_XX",
+    "actor": "1051",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1029_TIE_HAP_XX",
+    "actor": "1029",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1045_TAI_DIS_XX",
+    "actor": "1045",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1089_TIE_NEU_XX",
+    "actor": "1089",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1001_IEO_FEA_LO",
+    "actor": "1001",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1080_IWL_HAP_XX",
+    "actor": "1080",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1024_TAI_NEU_XX",
+    "actor": "1024",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1083_TAI_HAP_XX",
+    "actor": "1083",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1033_IWW_DIS_XX",
+    "actor": "1033",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1023_WSI_FEA_XX",
+    "actor": "1023",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1055_IWL_SAD_XX",
+    "actor": "1055",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1085_IEO_NEU_XX",
+    "actor": "1085",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1025_IEO_DIS_LO",
+    "actor": "1025",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1042_DFA_SAD_XX",
+    "actor": "1042",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1059_IEO_DIS_LO",
+    "actor": "1059",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1071_DFA_DIS_XX",
+    "actor": "1071",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1068_DFA_NEU_XX",
+    "actor": "1068",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1063_TAI_FEA_XX",
+    "actor": "1063",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1082_WSI_DIS_XX",
+    "actor": "1082",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1047_IWW_HAP_XX",
+    "actor": "1047",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1075_IWL_ANG_XX",
+    "actor": "1075",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1026_TSI_ANG_XX",
+    "actor": "1026",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1016_IEO_ANG_MD",
+    "actor": "1016",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1031_IOM_DIS_XX",
+    "actor": "1031",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1028_IOM_FEA_XX",
+    "actor": "1028",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1071_IEO_ANG_LO",
+    "actor": "1071",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1090_IEO_DIS_MD",
+    "actor": "1090",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1058_IEO_FEA_HI",
+    "actor": "1058",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1058_ITS_ANG_XX",
+    "actor": "1058",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1016_IWL_FEA_XX",
+    "actor": "1016",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1053_IEO_ANG_MD",
+    "actor": "1053",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1065_IOM_NEU_XX",
+    "actor": "1065",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1070_IOM_DIS_XX",
+    "actor": "1070",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1036_ITH_FEA_XX",
+    "actor": "1036",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1014_TAI_DIS_XX",
+    "actor": "1014",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1040_IEO_DIS_MD",
+    "actor": "1040",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1053_TSI_HAP_XX",
+    "actor": "1053",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1089_WSI_DIS_XX",
+    "actor": "1089",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1069_IWL_DIS_XX",
+    "actor": "1069",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1078_ITH_NEU_XX",
+    "actor": "1078",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1012_IWL_FEA_XX",
+    "actor": "1012",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1050_ITS_FEA_XX",
+    "actor": "1050",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1006_IWL_NEU_XX",
+    "actor": "1006",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1046_DFA_SAD_XX",
+    "actor": "1046",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1005_ITH_SAD_XX",
+    "actor": "1005",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1043_IEO_DIS_HI",
+    "actor": "1043",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1026_MTI_FEA_XX",
+    "actor": "1026",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1002_IOM_HAP_XX",
+    "actor": "1002",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1033_IEO_HAP_HI",
+    "actor": "1033",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1090_WSI_ANG_XX",
+    "actor": "1090",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1084_IEO_FEA_LO",
+    "actor": "1084",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1068_IWL_HAP_XX",
+    "actor": "1068",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1026_IEO_HAP_HI",
+    "actor": "1026",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1007_WSI_FEA_XX",
+    "actor": "1007",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1005_IEO_HAP_HI",
+    "actor": "1005",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1034_WSI_ANG_XX",
+    "actor": "1034",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1055_TIE_NEU_XX",
+    "actor": "1055",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1032_WSI_DIS_XX",
+    "actor": "1032",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1069_IOM_NEU_XX",
+    "actor": "1069",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1003_TSI_SAD_XX",
+    "actor": "1003",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1072_TAI_FEA_XX",
+    "actor": "1072",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1018_WSI_SAD_XX",
+    "actor": "1018",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1041_IEO_ANG_MD",
+    "actor": "1041",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1034_IWW_FEA_XX",
+    "actor": "1034",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1015_TSI_FEA_XX",
+    "actor": "1015",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1009_IEO_SAD_LO",
+    "actor": "1009",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1085_ITH_HAP_XX",
+    "actor": "1085",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1050_WSI_HAP_XX",
+    "actor": "1050",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1050_IOM_SAD_XX",
+    "actor": "1050",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1006_DFA_HAP_XX",
+    "actor": "1006",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1063_WSI_DIS_XX",
+    "actor": "1063",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1016_TSI_DIS_XX",
+    "actor": "1016",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1018_MTI_HAP_XX",
+    "actor": "1018",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1055_TAI_ANG_XX",
+    "actor": "1055",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1065_WSI_HAP_XX",
+    "actor": "1065",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1088_IWW_SAD_XX",
+    "actor": "1088",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1058_IEO_SAD_MD",
+    "actor": "1058",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1042_IEO_SAD_HI",
+    "actor": "1042",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1032_TIE_FEA_XX",
+    "actor": "1032",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1007_IWL_SAD_XX",
+    "actor": "1007",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1081_ITH_DIS_XX",
+    "actor": "1081",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1089_WSI_SAD_XX",
+    "actor": "1089",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1071_WSI_FEA_XX",
+    "actor": "1071",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1091_IEO_SAD_MD",
+    "actor": "1091",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1059_IEO_FEA_LO",
+    "actor": "1059",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1042_IEO_ANG_LO",
+    "actor": "1042",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1033_IEO_ANG_MD",
+    "actor": "1033",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1020_IWL_DIS_XX",
+    "actor": "1020",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1086_IWL_SAD_XX",
+    "actor": "1086",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1086_ITS_ANG_XX",
+    "actor": "1086",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1075_IWL_DIS_XX",
+    "actor": "1075",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1090_WSI_DIS_XX",
+    "actor": "1090",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1015_IOM_HAP_XX",
+    "actor": "1015",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1086_IEO_DIS_LO",
+    "actor": "1086",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1009_DFA_DIS_XX",
+    "actor": "1009",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1080_IEO_DIS_LO",
+    "actor": "1080",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1084_IOM_NEU_XX",
+    "actor": "1084",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1012_IWW_FEA_XX",
+    "actor": "1012",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1077_IWL_FEA_XX",
+    "actor": "1077",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1019_ITS_NEU_XX",
+    "actor": "1019",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1012_IEO_DIS_HI",
+    "actor": "1012",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1030_TIE_HAP_XX",
+    "actor": "1030",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1045_DFA_HAP_XX",
+    "actor": "1045",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1062_IOM_SAD_XX",
+    "actor": "1062",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1026_WSI_DIS_XX",
+    "actor": "1026",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1019_TAI_DIS_XX",
+    "actor": "1019",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1085_DFA_DIS_XX",
+    "actor": "1085",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1068_TIE_DIS_XX",
+    "actor": "1068",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1078_DFA_FEA_XX",
+    "actor": "1078",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1040_ITH_SAD_XX",
+    "actor": "1040",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1060_IEO_ANG_LO",
+    "actor": "1060",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1032_IEO_SAD_HI",
+    "actor": "1032",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1091_IWL_FEA_XX",
+    "actor": "1091",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1073_TSI_HAP_XX",
+    "actor": "1073",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1086_IEO_HAP_HI",
+    "actor": "1086",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1043_IWW_DIS_XX",
+    "actor": "1043",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1064_TIE_HAP_XX",
+    "actor": "1064",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1034_TSI_HAP_XX",
+    "actor": "1034",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1034_IEO_DIS_HI",
+    "actor": "1034",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1021_IWL_SAD_XX",
+    "actor": "1021",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1049_DFA_SAD_XX",
+    "actor": "1049",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1025_ITS_HAP_XX",
+    "actor": "1025",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1050_DFA_HAP_XX",
+    "actor": "1050",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1015_ITS_SAD_XX",
+    "actor": "1015",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1032_IEO_ANG_HI",
+    "actor": "1032",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1033_DFA_ANG_XX",
+    "actor": "1033",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1082_IWW_ANG_XX",
+    "actor": "1082",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1004_IWL_SAD_XX",
+    "actor": "1004",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1059_TIE_NEU_XX",
+    "actor": "1059",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1058_TAI_DIS_XX",
+    "actor": "1058",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1088_IOM_NEU_XX",
+    "actor": "1088",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1045_IWL_ANG_XX",
+    "actor": "1045",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1082_DFA_FEA_XX",
+    "actor": "1082",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1023_TSI_FEA_XX",
+    "actor": "1023",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1079_ITS_SAD_XX",
+    "actor": "1079",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1069_ITS_NEU_XX",
+    "actor": "1069",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1007_TAI_ANG_XX",
+    "actor": "1007",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1066_IOM_FEA_XX",
+    "actor": "1066",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1054_ITH_HAP_XX",
+    "actor": "1054",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1071_WSI_SAD_XX",
+    "actor": "1071",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1053_IWL_DIS_XX",
+    "actor": "1053",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1077_ITH_SAD_XX",
+    "actor": "1077",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1001_MTI_ANG_XX",
+    "actor": "1001",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1010_TAI_DIS_XX",
+    "actor": "1010",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1028_DFA_NEU_XX",
+    "actor": "1028",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1040_ITH_ANG_XX",
+    "actor": "1040",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1036_IWW_NEU_XX",
+    "actor": "1036",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1079_MTI_ANG_XX",
+    "actor": "1079",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1035_TIE_ANG_XX",
+    "actor": "1035",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1001_TIE_ANG_XX",
+    "actor": "1001",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1034_TSI_SAD_XX",
+    "actor": "1034",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1045_TAI_NEU_XX",
+    "actor": "1045",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1052_IOM_FEA_XX",
+    "actor": "1052",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1045_TAI_FEA_XX",
+    "actor": "1045",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1020_IEO_NEU_XX",
+    "actor": "1020",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1078_ITS_ANG_XX",
+    "actor": "1078",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1071_TAI_SAD_XX",
+    "actor": "1071",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1084_IEO_ANG_MD",
+    "actor": "1084",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1049_TAI_DIS_XX",
+    "actor": "1049",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1016_MTI_SAD_XX",
+    "actor": "1016",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1061_IEO_ANG_MD",
+    "actor": "1061",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1019_TAI_ANG_XX",
+    "actor": "1019",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1049_IOM_NEU_XX",
+    "actor": "1049",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1021_TIE_NEU_XX",
+    "actor": "1021",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1075_IWL_SAD_XX",
+    "actor": "1075",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1076_ITS_FEA_XX",
+    "actor": "1076",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1043_ITH_HAP_XX",
+    "actor": "1043",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1083_IOM_DIS_XX",
+    "actor": "1083",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1048_IEO_HAP_LO",
+    "actor": "1048",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1087_IWL_ANG_XX",
+    "actor": "1087",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1013_IWW_HAP_XX",
+    "actor": "1013",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1080_IEO_SAD_MD",
+    "actor": "1080",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1004_IEO_ANG_HI",
+    "actor": "1004",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1039_MTI_FEA_XX",
+    "actor": "1039",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1065_IEO_FEA_HI",
+    "actor": "1065",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1047_ITH_ANG_XX",
+    "actor": "1047",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1072_IOM_SAD_XX",
+    "actor": "1072",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1055_TSI_SAD_XX",
+    "actor": "1055",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1046_TIE_NEU_XX",
+    "actor": "1046",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1036_IEO_HAP_MD",
+    "actor": "1036",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1089_IEO_ANG_LO",
+    "actor": "1089",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1050_TIE_DIS_XX",
+    "actor": "1050",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1058_MTI_HAP_XX",
+    "actor": "1058",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1054_IWL_ANG_XX",
+    "actor": "1054",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1002_TAI_FEA_XX",
+    "actor": "1002",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1080_ITH_NEU_XX",
+    "actor": "1080",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1016_IWW_DIS_XX",
+    "actor": "1016",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1030_TAI_DIS_XX",
+    "actor": "1030",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1027_TAI_ANG_XX",
+    "actor": "1027",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1069_TAI_HAP_XX",
+    "actor": "1069",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1084_TAI_FEA_XX",
+    "actor": "1084",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1046_WSI_SAD_XX",
+    "actor": "1046",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1057_IEO_NEU_XX",
+    "actor": "1057",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1088_IOM_DIS_XX",
+    "actor": "1088",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1078_IWL_FEA_XX",
+    "actor": "1078",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1036_ITH_SAD_XX",
+    "actor": "1036",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1057_IEO_ANG_LO",
+    "actor": "1057",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1054_IOM_NEU_XX",
+    "actor": "1054",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1072_WSI_DIS_XX",
+    "actor": "1072",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1061_IWW_FEA_XX",
+    "actor": "1061",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1023_TSI_ANG_XX",
+    "actor": "1023",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1055_TAI_NEU_XX",
+    "actor": "1055",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1091_IWL_ANG_XX",
+    "actor": "1091",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1021_DFA_DIS_XX",
+    "actor": "1021",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1023_MTI_HAP_XX",
+    "actor": "1023",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1090_IWW_SAD_XX",
+    "actor": "1090",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1046_IEO_FEA_MD",
+    "actor": "1046",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1006_IEO_ANG_HI",
+    "actor": "1006",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1010_TAI_NEU_XX",
+    "actor": "1010",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1059_TAI_DIS_XX",
+    "actor": "1059",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1063_DFA_HAP_XX",
+    "actor": "1063",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1048_IOM_ANG_XX",
+    "actor": "1048",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1028_ITS_ANG_XX",
+    "actor": "1028",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1032_MTI_NEU_XX",
+    "actor": "1032",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1083_ITS_ANG_XX",
+    "actor": "1083",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1015_IEO_DIS_LO",
+    "actor": "1015",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1057_IOM_FEA_XX",
+    "actor": "1057",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1028_ITS_DIS_XX",
+    "actor": "1028",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1014_DFA_SAD_XX",
+    "actor": "1014",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1007_IWW_DIS_XX",
+    "actor": "1007",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1015_ITH_ANG_XX",
+    "actor": "1015",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1006_WSI_DIS_XX",
+    "actor": "1006",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1036_DFA_NEU_XX",
+    "actor": "1036",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1022_TIE_DIS_XX",
+    "actor": "1022",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1021_IEO_FEA_MD",
+    "actor": "1021",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1017_MTI_DIS_XX",
+    "actor": "1017",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1038_IOM_ANG_XX",
+    "actor": "1038",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1022_IEO_FEA_LO",
+    "actor": "1022",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1054_TAI_FEA_XX",
+    "actor": "1054",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1036_ITH_DIS_XX",
+    "actor": "1036",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1080_IOM_DIS_XX",
+    "actor": "1080",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1048_WSI_SAD_XX",
+    "actor": "1048",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1076_IEO_DIS_LO",
+    "actor": "1076",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1071_IWL_NEU_XX",
+    "actor": "1071",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1037_TIE_SAD_XX",
+    "actor": "1037",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1042_IEO_FEA_HI",
+    "actor": "1042",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1078_IEO_SAD_LO",
+    "actor": "1078",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1039_IWW_FEA_XX",
+    "actor": "1039",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1055_TAI_DIS_XX",
+    "actor": "1055",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1017_WSI_ANG_XX",
+    "actor": "1017",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1007_ITS_ANG_XX",
+    "actor": "1007",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1007_IEO_SAD_MD",
+    "actor": "1007",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1070_ITS_SAD_XX",
+    "actor": "1070",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1088_TAI_FEA_XX",
+    "actor": "1088",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1065_IEO_ANG_MD",
+    "actor": "1065",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1055_DFA_FEA_XX",
+    "actor": "1055",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1032_WSI_FEA_XX",
+    "actor": "1032",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1058_MTI_DIS_XX",
+    "actor": "1058",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1083_WSI_NEU_XX",
+    "actor": "1083",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1081_TIE_HAP_XX",
+    "actor": "1081",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1068_ITH_NEU_XX",
+    "actor": "1068",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1050_IWW_SAD_XX",
+    "actor": "1050",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1009_WSI_FEA_XX",
+    "actor": "1009",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1062_MTI_NEU_XX",
+    "actor": "1062",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1012_MTI_DIS_XX",
+    "actor": "1012",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1036_IEO_DIS_LO",
+    "actor": "1036",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1060_IWL_FEA_XX",
+    "actor": "1060",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1046_TSI_HAP_XX",
+    "actor": "1046",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1060_TAI_DIS_XX",
+    "actor": "1060",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1054_IEO_DIS_MD",
+    "actor": "1054",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1068_IWL_SAD_XX",
+    "actor": "1068",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1045_MTI_NEU_XX",
+    "actor": "1045",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1078_IWL_SAD_XX",
+    "actor": "1078",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1051_TSI_HAP_XX",
+    "actor": "1051",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1040_ITS_SAD_XX",
+    "actor": "1040",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1039_IWW_HAP_XX",
+    "actor": "1039",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1068_IWW_DIS_XX",
+    "actor": "1068",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1031_IOM_HAP_XX",
+    "actor": "1031",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1042_IEO_HAP_HI",
+    "actor": "1042",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1080_TSI_HAP_XX",
+    "actor": "1080",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1001_TSI_SAD_XX",
+    "actor": "1001",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1062_ITH_FEA_XX",
+    "actor": "1062",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1012_IEO_HAP_LO",
+    "actor": "1012",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1089_IOM_HAP_XX",
+    "actor": "1089",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1084_DFA_SAD_XX",
+    "actor": "1084",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1061_IOM_FEA_XX",
+    "actor": "1061",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1038_DFA_SAD_XX",
+    "actor": "1038",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1041_MTI_NEU_XX",
+    "actor": "1041",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1043_ITS_FEA_XX",
+    "actor": "1043",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1063_ITH_ANG_XX",
+    "actor": "1063",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1074_IOM_NEU_XX",
+    "actor": "1074",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1073_DFA_NEU_XX",
+    "actor": "1073",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1070_IWL_NEU_XX",
+    "actor": "1070",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1003_DFA_DIS_XX",
+    "actor": "1003",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1011_TAI_ANG_XX",
+    "actor": "1011",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1076_ITS_ANG_XX",
+    "actor": "1076",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1068_IEO_HAP_LO",
+    "actor": "1068",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1007_IEO_FEA_MD",
+    "actor": "1007",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1060_DFA_SAD_XX",
+    "actor": "1060",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1073_WSI_SAD_XX",
+    "actor": "1073",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1077_DFA_NEU_XX",
+    "actor": "1077",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1058_TIE_FEA_XX",
+    "actor": "1058",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1075_IWW_FEA_XX",
+    "actor": "1075",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1089_DFA_ANG_XX",
+    "actor": "1089",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1057_IOM_DIS_XX",
+    "actor": "1057",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1086_MTI_NEU_XX",
+    "actor": "1086",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1046_IOM_ANG_XX",
+    "actor": "1046",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1080_TIE_SAD_XX",
+    "actor": "1080",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1058_IEO_HAP_LO",
+    "actor": "1058",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1045_IOM_HAP_XX",
+    "actor": "1045",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1088_MTI_FEA_XX",
+    "actor": "1088",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1061_TIE_NEU_XX",
+    "actor": "1061",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1008_TSI_DIS_XX",
+    "actor": "1008",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1063_IWL_NEU_XX",
+    "actor": "1063",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1003_IEO_NEU_XX",
+    "actor": "1003",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1002_TSI_NEU_XX",
+    "actor": "1002",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1086_TIE_FEA_XX",
+    "actor": "1086",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1014_ITS_ANG_XX",
+    "actor": "1014",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1034_ITH_NEU_XX",
+    "actor": "1034",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1020_IWW_HAP_XX",
+    "actor": "1020",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1089_ITH_HAP_XX",
+    "actor": "1089",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1020_MTI_ANG_XX",
+    "actor": "1020",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1086_ITS_NEU_XX",
+    "actor": "1086",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1028_TIE_FEA_XX",
+    "actor": "1028",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1010_ITS_SAD_XX",
+    "actor": "1010",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1061_IOM_SAD_XX",
+    "actor": "1061",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1020_DFA_DIS_XX",
+    "actor": "1020",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1034_ITS_DIS_XX",
+    "actor": "1034",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1087_IWW_FEA_XX",
+    "actor": "1087",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1050_IEO_ANG_LO",
+    "actor": "1050",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1013_TSI_ANG_XX",
+    "actor": "1013",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1023_DFA_NEU_XX",
+    "actor": "1023",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1028_DFA_DIS_XX",
+    "actor": "1028",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1088_ITS_SAD_XX",
+    "actor": "1088",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1039_IWL_DIS_XX",
+    "actor": "1039",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1091_ITH_HAP_XX",
+    "actor": "1091",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1049_TSI_ANG_XX",
+    "actor": "1049",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1039_DFA_NEU_XX",
+    "actor": "1039",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1079_IWL_FEA_XX",
+    "actor": "1079",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1025_IWL_ANG_XX",
+    "actor": "1025",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1012_MTI_NEU_XX",
+    "actor": "1012",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1030_IWL_FEA_XX",
+    "actor": "1030",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1029_ITS_DIS_XX",
+    "actor": "1029",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1088_IWL_HAP_XX",
+    "actor": "1088",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1010_WSI_ANG_XX",
+    "actor": "1010",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1004_DFA_NEU_XX",
+    "actor": "1004",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1039_IEO_DIS_LO",
+    "actor": "1039",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1065_ITS_FEA_XX",
+    "actor": "1065",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1020_ITH_NEU_XX",
+    "actor": "1020",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1018_IWL_FEA_XX",
+    "actor": "1018",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1014_IEO_DIS_HI",
+    "actor": "1014",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1045_MTI_SAD_XX",
+    "actor": "1045",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1036_IWW_ANG_XX",
+    "actor": "1036",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1064_IWW_ANG_XX",
+    "actor": "1064",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1006_TIE_NEU_XX",
+    "actor": "1006",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1074_IWW_FEA_XX",
+    "actor": "1074",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1016_WSI_HAP_XX",
+    "actor": "1016",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1008_TIE_ANG_XX",
+    "actor": "1008",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1062_MTI_FEA_XX",
+    "actor": "1062",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1065_IEO_SAD_HI",
+    "actor": "1065",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1071_ITH_DIS_XX",
+    "actor": "1071",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1027_IEO_FEA_MD",
+    "actor": "1027",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1037_IWW_HAP_XX",
+    "actor": "1037",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1059_ITH_ANG_XX",
+    "actor": "1059",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1044_TAI_FEA_XX",
+    "actor": "1044",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1034_TIE_ANG_XX",
+    "actor": "1034",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1077_IEO_ANG_LO",
+    "actor": "1077",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1033_IEO_DIS_MD",
+    "actor": "1033",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1012_IEO_ANG_HI",
+    "actor": "1012",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1051_TSI_SAD_XX",
+    "actor": "1051",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1041_MTI_HAP_XX",
+    "actor": "1041",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1059_TIE_HAP_XX",
+    "actor": "1059",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1061_IEO_DIS_LO",
+    "actor": "1061",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1012_ITS_NEU_XX",
+    "actor": "1012",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1062_ITH_ANG_XX",
+    "actor": "1062",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1072_IWL_ANG_XX",
+    "actor": "1072",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1001_ITH_FEA_XX",
+    "actor": "1001",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1032_ITH_SAD_XX",
+    "actor": "1032",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1027_TSI_DIS_XX",
+    "actor": "1027",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1028_IWW_SAD_XX",
+    "actor": "1028",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1016_IWW_NEU_XX",
+    "actor": "1016",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1038_TSI_NEU_XX",
+    "actor": "1038",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1040_TSI_NEU_XX",
+    "actor": "1040",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1060_TAI_HAP_XX",
+    "actor": "1060",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1011_IEO_FEA_LO",
+    "actor": "1011",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1043_IEO_ANG_MD",
+    "actor": "1043",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1042_IEO_DIS_MD",
+    "actor": "1042",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1075_IWL_HAP_XX",
+    "actor": "1075",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1020_TSI_SAD_XX",
+    "actor": "1020",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1039_IWW_SAD_XX",
+    "actor": "1039",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1004_ITH_FEA_XX",
+    "actor": "1004",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1043_IWL_HAP_XX",
+    "actor": "1043",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1002_IOM_ANG_XX",
+    "actor": "1002",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1010_ITS_FEA_XX",
+    "actor": "1010",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1010_IWL_NEU_XX",
+    "actor": "1010",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1048_MTI_DIS_XX",
+    "actor": "1048",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1067_TIE_NEU_XX",
+    "actor": "1067",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1009_ITH_HAP_XX",
+    "actor": "1009",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1028_ITH_HAP_XX",
+    "actor": "1028",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1087_MTI_SAD_XX",
+    "actor": "1087",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1085_IEO_FEA_HI",
+    "actor": "1085",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1075_TIE_NEU_XX",
+    "actor": "1075",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1074_IEO_SAD_LO",
+    "actor": "1074",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1046_IEO_ANG_HI",
+    "actor": "1046",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1078_TIE_ANG_XX",
+    "actor": "1078",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1089_ITS_SAD_XX",
+    "actor": "1089",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1006_ITS_HAP_XX",
+    "actor": "1006",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1068_TSI_ANG_XX",
+    "actor": "1068",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1039_ITH_NEU_XX",
+    "actor": "1039",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1005_DFA_FEA_XX",
+    "actor": "1005",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1022_TSI_HAP_XX",
+    "actor": "1022",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1049_IEO_HAP_LO",
+    "actor": "1049",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1045_ITH_ANG_XX",
+    "actor": "1045",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1043_TAI_SAD_XX",
+    "actor": "1043",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1007_IWL_HAP_XX",
+    "actor": "1007",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1001_WSI_NEU_XX",
+    "actor": "1001",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1072_IEO_HAP_MD",
+    "actor": "1072",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1004_WSI_HAP_XX",
+    "actor": "1004",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1090_DFA_FEA_XX",
+    "actor": "1090",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1014_IWL_NEU_XX",
+    "actor": "1014",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1035_IWL_FEA_XX",
+    "actor": "1035",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1079_TSI_NEU_XX",
+    "actor": "1079",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1066_WSI_SAD_XX",
+    "actor": "1066",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1035_TAI_SAD_XX",
+    "actor": "1035",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1065_MTI_NEU_XX",
+    "actor": "1065",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1072_DFA_NEU_XX",
+    "actor": "1072",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1028_TIE_ANG_XX",
+    "actor": "1028",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1004_TAI_FEA_XX",
+    "actor": "1004",
+    "emotion": "FEA",
+    "split": "test"
+  },
+  {
+    "name": "1060_MTI_ANG_XX",
+    "actor": "1060",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1044_IEO_ANG_MD",
+    "actor": "1044",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1073_IEO_FEA_LO",
+    "actor": "1073",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1073_IEO_FEA_MD",
+    "actor": "1073",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1073_MTI_ANG_XX",
+    "actor": "1073",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1073_TSI_SAD_XX",
+    "actor": "1073",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1021_MTI_ANG_XX",
+    "actor": "1021",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1069_TAI_FEA_XX",
+    "actor": "1069",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1032_IEO_HAP_HI",
+    "actor": "1032",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1059_TIE_ANG_XX",
+    "actor": "1059",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1050_DFA_ANG_XX",
+    "actor": "1050",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1089_MTI_NEU_XX",
+    "actor": "1089",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1035_TAI_NEU_XX",
+    "actor": "1035",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1052_IWL_HAP_XX",
+    "actor": "1052",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1076_DFA_NEU_XX",
+    "actor": "1076",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1052_MTI_ANG_XX",
+    "actor": "1052",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1020_TIE_ANG_XX",
+    "actor": "1020",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1050_TAI_FEA_XX",
+    "actor": "1050",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1048_IWW_NEU_XX",
+    "actor": "1048",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1018_WSI_NEU_XX",
+    "actor": "1018",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1090_IEO_HAP_MD",
+    "actor": "1090",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1042_IEO_ANG_MD",
+    "actor": "1042",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1026_IEO_FEA_MD",
+    "actor": "1026",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1021_IEO_ANG_LO",
+    "actor": "1021",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1042_ITH_NEU_XX",
+    "actor": "1042",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1012_TIE_ANG_XX",
+    "actor": "1012",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1059_MTI_FEA_XX",
+    "actor": "1059",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1063_ITS_NEU_XX",
+    "actor": "1063",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1032_DFA_NEU_XX",
+    "actor": "1032",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1077_TAI_DIS_XX",
+    "actor": "1077",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1033_DFA_FEA_XX",
+    "actor": "1033",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1023_TSI_SAD_XX",
+    "actor": "1023",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1026_IEO_SAD_HI",
+    "actor": "1026",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1003_ITH_ANG_XX",
+    "actor": "1003",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1012_IOM_HAP_XX",
+    "actor": "1012",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1032_IWL_DIS_XX",
+    "actor": "1032",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1033_IEO_NEU_XX",
+    "actor": "1033",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1015_TIE_NEU_XX",
+    "actor": "1015",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1024_TIE_FEA_XX",
+    "actor": "1024",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1046_WSI_DIS_XX",
+    "actor": "1046",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1030_MTI_DIS_XX",
+    "actor": "1030",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1074_TSI_ANG_XX",
+    "actor": "1074",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1029_IEO_NEU_XX",
+    "actor": "1029",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1062_IEO_HAP_LO",
+    "actor": "1062",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1087_DFA_NEU_XX",
+    "actor": "1087",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1001_ITS_HAP_XX",
+    "actor": "1001",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1062_ITH_DIS_XX",
+    "actor": "1062",
+    "emotion": "DIS",
+    "split": "test"
+  },
+  {
+    "name": "1010_TIE_SAD_XX",
+    "actor": "1010",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1084_IEO_HAP_LO",
+    "actor": "1084",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1001_TIE_SAD_XX",
+    "actor": "1001",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1010_IWW_HAP_XX",
+    "actor": "1010",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1008_DFA_NEU_XX",
+    "actor": "1008",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1066_TAI_ANG_XX",
+    "actor": "1066",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1078_IEO_HAP_HI",
+    "actor": "1078",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1068_DFA_ANG_XX",
+    "actor": "1068",
+    "emotion": "ANG",
+    "split": "test"
+  },
+  {
+    "name": "1029_IWW_ANG_XX",
+    "actor": "1029",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1075_IOM_DIS_XX",
+    "actor": "1075",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1014_ITH_HAP_XX",
+    "actor": "1014",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1084_TAI_HAP_XX",
+    "actor": "1084",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1035_IWL_HAP_XX",
+    "actor": "1035",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1089_TIE_DIS_XX",
+    "actor": "1089",
+    "emotion": "DIS",
+    "split": "train"
+  },
+  {
+    "name": "1001_IWW_HAP_XX",
+    "actor": "1001",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1014_IEO_HAP_LO",
+    "actor": "1014",
+    "emotion": "HAP",
+    "split": "test"
+  },
+  {
+    "name": "1004_IEO_NEU_XX",
+    "actor": "1004",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1090_TIE_SAD_XX",
+    "actor": "1090",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1069_IWW_FEA_XX",
+    "actor": "1069",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1080_TAI_FEA_XX",
+    "actor": "1080",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1014_ITS_SAD_XX",
+    "actor": "1014",
+    "emotion": "SAD",
+    "split": "test"
+  },
+  {
+    "name": "1043_IEO_SAD_MD",
+    "actor": "1043",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1084_WSI_NEU_XX",
+    "actor": "1084",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1062_IWW_NEU_XX",
+    "actor": "1062",
+    "emotion": "NEU",
+    "split": "test"
+  },
+  {
+    "name": "1073_IWW_HAP_XX",
+    "actor": "1073",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1091_IWW_FEA_XX",
+    "actor": "1091",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1056_IEO_ANG_HI",
+    "actor": "1056",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1039_IEO_ANG_MD",
+    "actor": "1039",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1003_TSI_FEA_XX",
+    "actor": "1003",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1090_IEO_ANG_MD",
+    "actor": "1090",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1025_MTI_FEA_XX",
+    "actor": "1025",
+    "emotion": "FEA",
+    "split": "train"
+  },
+  {
+    "name": "1058_IWL_ANG_XX",
+    "actor": "1058",
+    "emotion": "ANG",
+    "split": "train"
+  },
+  {
+    "name": "1032_IWW_HAP_XX",
+    "actor": "1032",
+    "emotion": "HAP",
+    "split": "train"
+  },
+  {
+    "name": "1044_DFA_NEU_XX",
+    "actor": "1044",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1082_MTI_NEU_XX",
+    "actor": "1082",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1066_ITS_NEU_XX",
+    "actor": "1066",
+    "emotion": "NEU",
+    "split": "train"
+  },
+  {
+    "name": "1052_TAI_SAD_XX",
+    "actor": "1052",
+    "emotion": "SAD",
+    "split": "train"
+  },
+  {
+    "name": "1021_TAI_FEA_XX",
+    "actor": "1021",
+    "emotion": "FEA",
+    "split": "train"
+  }
+]

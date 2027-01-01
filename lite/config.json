@@ -1,0 +1,22 @@
+{
+  "gnm_version": "4.0",
+  "gnm_variant": "head",
+  "files": {
+    "face_detector": "face_detector.onnx",
+    "landmarks": "landmarks.onnx",
+    "landmarks_gpu": "landmarks_fp16.onnx",
+    "params": "params.onnx",
+    "geometry": "geometry.npz"
+  },
+  "params_inputs": {
+    "points": ["N", 729, 2],
+    "camera_to_image": ["N", 3, 3]
+  },
+  "params_outputs": {
+    "expression.coefficients": ["N", 383],
+    "identity.coefficients": ["N", 253],
+    "rotations.rotmats": ["N", 4, 3, 3],
+    "translation.camera": ["N", 3],
+    "valid": ["N"]
+  }
+}

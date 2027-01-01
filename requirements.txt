@@ -1,0 +1,8 @@
+numpy
+scipy
+scikit-learn
+opencv-python-headless
+onnxruntime
+moderngl
+Pillow
+pocketsphinx==5.0.4

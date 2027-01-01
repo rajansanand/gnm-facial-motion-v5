@@ -1,0 +1,12 @@
+[
+  {
+    "excluded": "1045_IWL_DIS_XX",
+    "replacement": "1045_DFA_DIS_XX",
+    "reason": "unrecoverable alignment or invalid duration"
+  },
+  {
+    "excluded": "1076_MTI_NEU_XX",
+    "replacement": "1076_DFA_NEU_XX",
+    "reason": "unrecoverable alignment or invalid duration"
+  }
+]

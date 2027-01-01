@@ -1,0 +1,6 @@
+GNM Facial Motion V5
+An independent research prototype released by Anand S Raj with assistance from Dot.
+Original project code and learned regression weights are released under Apache-2.0, to the extent the publisher holds rights. No affiliation with or endorsement by Google, CREMA-D authors or Kokoro contributors is implied.
+
+Includes material and dependencies from Google GNM Head v4.0 (Google LLC, Apache-2.0), GNM v4 Lite (Apache-2.0; see lite/NOTICE and lite/licenses), Kokoro (Apache-2.0 model; Kokoro-ONNX MIT wrapper), and YuNet (MIT).
+The dataset-derived records and regeneration recipe are provided under Open Database License 1.0; individual contents under Database Contents License 1.0. Source: CREMA-D, Cao et al. 2014, https://github.com/CheyneyComputerScience/CREMA-D, https://doi.org/10.1109/TAFFC.2014.2336244. No real actor recordings are distributed.

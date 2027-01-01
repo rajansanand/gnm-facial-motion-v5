@@ -1,0 +1,124 @@
+{
+  "clips": 1092,
+  "train_clips": 912,
+  "test_clips": 180,
+  "train_actors": 76,
+  "test_actors": 15,
+  "train_frames": 35616,
+  "test_frames": 6769,
+  "training_seconds": 23.22,
+  "parameters": 183644,
+  "comparisons": {
+    "original_36": {
+      "clips": 36,
+      "v4_temporal": {
+        "motion_rmse": 0.21920552849769592,
+        "lower_face_rmse": 0.23071056604385376,
+        "mouth_aperture_rmse_mm": 2.4739902019500732,
+        "mouth_aperture_corr": 0.45070250349572116,
+        "acceleration_rms_eyes_brows": 0.008751798421144485,
+        "acceleration_rms_mouth_tongue": 0.023922346532344818,
+        "acceleration_rms_pose_gaze": 0.0026351308915764093
+      },
+      "v5_temporal": {
+        "motion_rmse": 0.2176528126001358,
+        "lower_face_rmse": 0.22783084213733673,
+        "mouth_aperture_rmse_mm": 2.4397013187408447,
+        "mouth_aperture_corr": 0.4839357726440854,
+        "acceleration_rms_eyes_brows": 0.007501412648707628,
+        "acceleration_rms_mouth_tongue": 0.02251889370381832,
+        "acceleration_rms_pose_gaze": 0.0024458100087940693
+      },
+      "v4_viseme": {
+        "prior_mouth_rmse": 0.2130218744277954,
+        "aligned_mouth_rmse": 0.20983831584453583,
+        "prior_aperture_rmse_mm": 2.4739902019500732,
+        "aligned_aperture_rmse_mm": 2.2988250255584717,
+        "prior_aperture_corr": 0.4507025131953723,
+        "aligned_aperture_corr": 0.5670377107909188
+      },
+      "v5_viseme": {
+        "prior_mouth_rmse": 0.21035301685333252,
+        "aligned_mouth_rmse": 0.20697976648807526,
+        "prior_aperture_rmse_mm": 2.4397013187408447,
+        "aligned_aperture_rmse_mm": 2.256863594055176,
+        "prior_aperture_corr": 0.48393577671398297,
+        "aligned_aperture_corr": 0.5906856122092798
+      }
+    },
+    "new_test_actors": {
+      "clips": 108,
+      "v4_temporal": {
+        "motion_rmse": 0.26759812235832214,
+        "lower_face_rmse": 0.2778434455394745,
+        "mouth_aperture_rmse_mm": 2.818110466003418,
+        "mouth_aperture_corr": 0.5484521805876326,
+        "acceleration_rms_eyes_brows": 0.010015745647251606,
+        "acceleration_rms_mouth_tongue": 0.026898164302110672,
+        "acceleration_rms_pose_gaze": 0.0028898781165480614
+      },
+      "v5_temporal": {
+        "motion_rmse": 0.2633361220359802,
+        "lower_face_rmse": 0.2734105587005615,
+        "mouth_aperture_rmse_mm": 2.7757091522216797,
+        "mouth_aperture_corr": 0.5763443179881332,
+        "acceleration_rms_eyes_brows": 0.008351625874638557,
+        "acceleration_rms_mouth_tongue": 0.025931181386113167,
+        "acceleration_rms_pose_gaze": 0.0028036278672516346
+      },
+      "v4_viseme": {
+        "prior_mouth_rmse": 0.25641903281211853,
+        "aligned_mouth_rmse": 0.2530275285243988,
+        "prior_aperture_rmse_mm": 2.818110466003418,
+        "aligned_aperture_rmse_mm": 2.6616015434265137,
+        "prior_aperture_corr": 0.5484521761924545,
+        "aligned_aperture_corr": 0.6161748121020159
+      },
+      "v5_viseme": {
+        "prior_mouth_rmse": 0.2523159086704254,
+        "aligned_mouth_rmse": 0.24878381192684174,
+        "prior_aperture_rmse_mm": 2.7757091522216797,
+        "aligned_aperture_rmse_mm": 2.625070095062256,
+        "prior_aperture_corr": 0.5763443187864022,
+        "aligned_aperture_corr": 0.6347789202020482
+      }
+    },
+    "all_test": {
+      "clips": 180,
+      "v4_temporal": {
+        "motion_rmse": 0.2516179084777832,
+        "lower_face_rmse": 0.26266831159591675,
+        "mouth_aperture_rmse_mm": 2.7028284072875977,
+        "mouth_aperture_corr": 0.5300746104204259,
+        "acceleration_rms_eyes_brows": 0.009607053361833096,
+        "acceleration_rms_mouth_tongue": 0.02600065805017948,
+        "acceleration_rms_pose_gaze": 0.002831966383382678
+      },
+      "v5_temporal": {
+        "motion_rmse": 0.2480378895998001,
+        "lower_face_rmse": 0.25847524404525757,
+        "mouth_aperture_rmse_mm": 2.6548562049865723,
+        "mouth_aperture_corr": 0.5644551268696532,
+        "acceleration_rms_eyes_brows": 0.008072962984442711,
+        "acceleration_rms_mouth_tongue": 0.02491149492561817,
+        "acceleration_rms_pose_gaze": 0.002697540679946542
+      },
+      "v4_viseme": {
+        "prior_mouth_rmse": 0.24248351156711578,
+        "aligned_mouth_rmse": 0.23918943107128143,
+        "prior_aperture_rmse_mm": 2.7028284072875977,
+        "aligned_aperture_rmse_mm": 2.5364818572998047,
+        "prior_aperture_corr": 0.5300746078517282,
+        "aligned_aperture_corr": 0.6108755957821563
+      },
+      "v5_viseme": {
+        "prior_mouth_rmse": 0.2386033684015274,
+        "aligned_mouth_rmse": 0.23514381051063538,
+        "prior_aperture_rmse_mm": 2.6548564434051514,
+        "aligned_aperture_rmse_mm": 2.4908111095428467,
+        "prior_aperture_corr": 0.5644551269938008,
+        "aligned_aperture_corr": 0.6341789545907659
+      }
+    }
+  }
+}

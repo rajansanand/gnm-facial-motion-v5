@@ -1,0 +1,20 @@
+[
+  {
+    "text": "I thought we were just here for the meeting.",
+    "emotion": "NEU",
+    "audio": "voice/demo_00.wav",
+    "duration_s": 2.8013333333333335
+  },
+  {
+    "text": "Oh, brilliant! We can go home early.",
+    "emotion": "HAP",
+    "audio": "voice/demo_01.wav",
+    "duration_s": 2.929333333333333
+  },
+  {
+    "text": "Wait... you wanted me to give the presentation?",
+    "emotion": "FEA",
+    "audio": "voice/demo_02.wav",
+    "duration_s": 3.1213333333333333
+  }
+]

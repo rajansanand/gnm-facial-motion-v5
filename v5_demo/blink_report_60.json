@@ -1,0 +1,187 @@
+{
+  "num_source_blinks": 24,
+  "source_examples": [
+    {
+      "clip": "1075_IWW_FEA_XX",
+      "frame_at_15fps": 7,
+      "measured_closure_mm": 10.15564979794054
+    },
+    {
+      "clip": "1089_DFA_ANG_XX",
+      "frame_at_15fps": 12,
+      "measured_closure_mm": 10.092898242237075
+    },
+    {
+      "clip": "1047_ITH_ANG_XX",
+      "frame_at_15fps": 13,
+      "measured_closure_mm": 9.657297821864914
+    },
+    {
+      "clip": "1065_IEO_ANG_MD",
+      "frame_at_15fps": 4,
+      "measured_closure_mm": 9.459546797832044
+    },
+    {
+      "clip": "1065_IEO_FEA_HI",
+      "frame_at_15fps": 14,
+      "measured_closure_mm": 9.115456985465965
+    },
+    {
+      "clip": "1008_IEO_FEA_LO",
+      "frame_at_15fps": 6,
+      "measured_closure_mm": 9.04656725740995
+    },
+    {
+      "clip": "1020_MTI_ANG_XX",
+      "frame_at_15fps": 34,
+      "measured_closure_mm": 9.031414768828405
+    },
+    {
+      "clip": "1067_DFA_NEU_XX",
+      "frame_at_15fps": 22,
+      "measured_closure_mm": 9.02382365064663
+    },
+    {
+      "clip": "1008_TIE_ANG_XX",
+      "frame_at_15fps": 19,
+      "measured_closure_mm": 8.869163731256538
+    },
+    {
+      "clip": "1065_IEO_SAD_HI",
+      "frame_at_15fps": 8,
+      "measured_closure_mm": 8.81562755497552
+    },
+    {
+      "clip": "1065_IOM_NEU_XX",
+      "frame_at_15fps": 8,
+      "measured_closure_mm": 8.71101398741517
+    },
+    {
+      "clip": "1051_TSI_SAD_XX",
+      "frame_at_15fps": 18,
+      "measured_closure_mm": 8.512974268184633
+    },
+    {
+      "clip": "1065_MTI_NEU_XX",
+      "frame_at_15fps": 7,
+      "measured_closure_mm": 8.476566474919952
+    },
+    {
+      "clip": "1075_IWL_ANG_XX",
+      "frame_at_15fps": 32,
+      "measured_closure_mm": 8.443259925981424
+    },
+    {
+      "clip": "1047_WSI_NEU_XX",
+      "frame_at_15fps": 20,
+      "measured_closure_mm": 8.341021310435384
+    },
+    {
+      "clip": "1075_ITS_FEA_XX",
+      "frame_at_15fps": 4,
+      "measured_closure_mm": 8.336392258689852
+    },
+    {
+      "clip": "1089_DFA_FEA_XX",
+      "frame_at_15fps": 24,
+      "measured_closure_mm": 8.275247095472594
+    },
+    {
+      "clip": "1089_IEO_ANG_LO",
+      "frame_at_15fps": 16,
+      "measured_closure_mm": 8.271214106776204
+    },
+    {
+      "clip": "1044_IEO_ANG_MD",
+      "frame_at_15fps": 7,
+      "measured_closure_mm": 8.261124924083555
+    },
+    {
+      "clip": "1073_ITH_NEU_XX",
+      "frame_at_15fps": 28,
+      "measured_closure_mm": 8.21885443761037
+    },
+    {
+      "clip": "1047_DFA_ANG_XX",
+      "frame_at_15fps": 9,
+      "measured_closure_mm": 8.182362264923716
+    },
+    {
+      "clip": "1051_IWL_SAD_XX",
+      "frame_at_15fps": 33,
+      "measured_closure_mm": 8.156008363964638
+    },
+    {
+      "clip": "1023_TIE_ANG_XX",
+      "frame_at_15fps": 4,
+      "measured_closure_mm": 8.14927117864935
+    },
+    {
+      "clip": "1065_IWW_DIS_XX",
+      "frame_at_15fps": 22,
+      "measured_closure_mm": 8.054451950916524
+    }
+  ],
+  "blink_events": [
+    {
+      "peak_frame": 67,
+      "seconds": 1.12,
+      "duration_frames": 14
+    },
+    {
+      "peak_frame": 237,
+      "seconds": 3.96,
+      "duration_frames": 14
+    },
+    {
+      "peak_frame": 385,
+      "seconds": 6.43,
+      "duration_frames": 14
+    },
+    {
+      "peak_frame": 502,
+      "seconds": 8.38,
+      "duration_frames": 14
+    }
+  ],
+  "gap_peak_frames_mm": [
+    [
+      0.6610053945490986,
+      0.43899448279444897
+    ],
+    [
+      0.6762842493617338,
+      0.4237157425718374
+    ],
+    [
+      0.658729688003846,
+      0.4412701457495869
+    ],
+    [
+      0.6376344797594147,
+      0.462365556232875
+    ]
+  ],
+  "target_neutral_gap_mm": [
+    7.485812453703778,
+    7.464024463450736
+  ],
+  "before_peak_gaps_mm": [
+    [
+      6.287589639080678,
+      6.215151125410013
+    ],
+    [
+      5.89571590308331,
+      5.781896227230123
+    ],
+    [
+      7.375447054324097,
+      7.336539257698363
+    ],
+    [
+      7.5452365521965366,
+      7.553593462172694
+    ]
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "phone_count_non_silence": 77,
+  "bilabial_events": [
+    {
+      "phone": "M",
+      "word": "meeting",
+      "start": 1.79,
+      "end": 1.92,
+      "frame": 111,
+      "prior_gap_mm": 6.846095898449037,
+      "v4_gap_mm": 0.3398835885905795,
+      "weight": 0.9486523270606995
+    },
+    {
+      "phone": "B",
+      "word": "brilliant",
+      "start": 3.3333333333333335,
+      "end": 3.4433333333333334,
+      "frame": 203,
+      "prior_gap_mm": 9.896730981064602,
+      "v4_gap_mm": 0.34028620357463807,
+      "weight": 0.8862529993057251
+    },
+    {
+      "phone": "M",
+      "word": "home",
+      "start": 4.703333333333333,
+      "end": 4.783333333333333,
+      "frame": 284,
+      "prior_gap_mm": 11.828627248497574,
+      "v4_gap_mm": 0.34064939401529265,
+      "weight": 0.7365923523902893
+    },
+    {
+      "phone": "M",
+      "word": "me",
+      "start": 7.071666666666667,
+      "end": 7.131666666666667,
+      "frame": 426,
+      "prior_gap_mm": 7.985964397178939,
+      "v4_gap_mm": 0.3405432593624842,
+      "weight": 0.4769761562347412
+    },
+    {
+      "phone": "P",
+      "word": "presentation",
+      "start": 7.571666666666667,
+      "end": 7.671666666666667,
+      "frame": 457,
+      "prior_gap_mm": 10.575075566897779,
+      "v4_gap_mm": 0.34024420542551964,
+      "weight": 0.816942572593689
+    }
+  ],
+  "labiodental_events": [
+    {
+      "phone": "F",
+      "word": "for(2)",
+      "start": 1.53,
+      "end": 1.64,
+      "frame": 95,
+      "prior_gap_mm": 8.901272237512691,
+      "v4_gap_mm": 2.2265658816821188,
+      "weight": 0.8439730405807495
+    },
+    {
+      "phone": "V",
+      "word": "give",
+      "start": 7.421666666666667,
+      "end": 7.501666666666667,
+      "frame": 447,
+      "prior_gap_mm": 9.77735951462735,
+      "v4_gap_mm": 2.7577150942987103,
+      "weight": 0.7597701549530029
+    }
+  ],
+  "prior_bilabial_mean_gap_mm": 9.426498818417587,
+  "v4_bilabial_mean_gap_mm": 0.3403213301937028,
+  "minimum_inner_gap_mm": 0.32065348052886344,
+  "labiodental_contact_geometry": [
+    {
+      "phone": "F",
+      "word": "for(2)",
+      "frame": 95,
+      "before_contact_filter_mm": 1.7577335834503174,
+      "after_contact_filter_mm": 0.6574093103408813
+    },
+    {
+      "phone": "V",
+      "word": "give",
+      "frame": 447,
+      "before_contact_filter_mm": 1.7498347759246826,
+      "after_contact_filter_mm": 0.6570731401443481
+    }
+  ],
+  "head_eye_motion_identical": true,
+  "frames": 535
+}

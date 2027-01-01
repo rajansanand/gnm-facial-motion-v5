@@ -1,0 +1,23 @@
+Lite parameter estimator for GNM Head v4
+Copyright GNM Tracker contributors
+
+This is not an official Google release. Licensed under the Apache License 2.0.
+
+params.onnx contains weights trained by the GNM Tracker contributors. It also
+includes joint positions from Google's GNM Head v4.0.
+
+landmarks.onnx and landmarks_fp16.onnx are modified forms of Google GLR-Small
+v4.0 (ViT Edge XXS) (google/glr-v4, Google LLC, Apache License 2.0). The LiteRT
+graph was converted to ONNX and its inputs and outputs were renamed. The FP16
+file also uses mixed precision.
+
+geometry.npz is a modified subset of Google's GNM Head v4.0 (google/gnm-v4,
+Google LLC, Apache License 2.0), reduced to the 729 landmark vertices, with
+landmark weights added. The tongue mesh is adapted from work by Salvador
+Medina, MIT License. See licenses/GNM.txt.
+
+face_detector.onnx is YuNet 2023mar, Copyright (c) 2020 Shiqi Yu, MIT License.
+See licenses/YuNet.txt.
+
+example.jpg and the photos in preview.jpg are frames from the synthetic sample
+videos of Google GNM, by Google LLC (GNM Team), Apache License 2.0.

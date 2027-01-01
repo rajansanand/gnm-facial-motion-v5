@@ -67,3 +67,5 @@ Sources: [CREMA-D](https://github.com/CheyneyComputerScience/CREMA-D), [GNM Head
 ### Release smoke test
 
 The packaged `setup.sh` and `generate_demo.sh` were executed on a fresh CPU cloud environment: phoneme alignment, expression inference, 60 Hz rig sampling, blink and viseme layers, 535 native 1080×1920 frames and successful complete decoding. The re-render took 35.88 seconds; exact package versions are in requirements-lock.txt. The release's original preview remains the original V5 render, not the newly re-encoded smoke-test export.
+
+The dataset preparation entry point was also smoke-tested on one original manifest clip (37 valid tracked frames, SHA-256 verified and phonemes aligned; temporary recording removed). The final full training report is from the original 1,092-clip run; a second full training run was not performed for packaging.
